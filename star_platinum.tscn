@@ -1,0 +1,924 @@
+[gd_scene load_steps=12 format=3 uid="uid://qv7x5bsxkq6b"]
+
+[ext_resource type="PackedScene" uid="uid://cw5m0ig1vcem4" path="res://Stardust Crusaders/star_platinum/star_platinum.fbx" id="1_4m3ot"]
+[ext_resource type="Texture2D" uid="uid://c08cjxoox8ich" path="res://Stardust Crusaders/star_platinum/Tex.png" id="2_4okfd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dtja7"]
+albedo_texture = ExtResource("2_4okfd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p07bf"]
+albedo_texture = ExtResource("2_4okfd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gkflk"]
+albedo_texture = ExtResource("2_4okfd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fh8h0"]
+albedo_texture = ExtResource("2_4okfd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sipwn"]
+albedo_texture = ExtResource("2_4okfd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r5tcp"]
+albedo_texture = ExtResource("2_4okfd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lm134"]
+albedo_texture = ExtResource("2_4okfd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gq5ho"]
+albedo_texture = ExtResource("2_4okfd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0h8k0"]
+albedo_texture = ExtResource("2_4okfd")
+
+[node name="star_platinum" instance=ExtResource("1_4m3ot")]
+
+[node name="Skeleton3D" parent="Star Platinum (part 3)/Star Platinum (part 3)_arm" index="0"]
+bones/3/position = Vector3(-1.4551928e-15, 0.008634837, -3.8732816e-11)
+bones/3/rotation = Quaternion(1, 4.213789e-12, 4.371139e-08, 0.00015397581)
+bones/4/position = Vector3(-4.526324e-06, -3.6605084e-05, 9.2114924e-08)
+bones/4/rotation = Quaternion(1, 0, 7.549791e-08, -0.00015397581)
+bones/5/position = Vector3(4.526317e-06, 0.0017120201, 0.000114130344)
+bones/5/rotation = Quaternion(0.061309915, 0.00040150704, 0.000401479, 0.99811864)
+bones/6/position = Vector3(2.2384928e-07, 0.0017622134, -1.9487256e-06)
+bones/6/rotation = Quaternion(-0.108083524, -0.0027885686, -0.002547351, 0.99413466)
+bones/6/scale = Vector3(0.9999999, 0.99999994, 0.99999976)
+bones/7/position = Vector3(-7.971297e-12, 0.0016363469, 1.4034583e-12)
+bones/7/rotation = Quaternion(-0.0012701503, -0.00016901751, -0.00017959363, 0.99999917)
+bones/7/scale = Vector3(1, 1, 1.0000001)
+bones/8/position = Vector3(1.2539466e-06, 0.002472948, -0.000111431145)
+bones/8/rotation = Quaternion(0.17040825, 0.0027273276, 0.0021267338, 0.9853675)
+bones/9/position = Vector3(1.0072342e-12, 0.00072100625, -1.7689944e-10)
+bones/9/rotation = Quaternion(-0.035860695, 2.2520177e-09, 1.2736502e-09, 0.9993568)
+bones/9/scale = Vector3(1, 0.9999999, 0.99999994)
+bones/10/position = Vector3(1.8626423e-13, 0.0011943735, 3.0863878e-10)
+bones/10/rotation = Quaternion(-0.087125555, -2.1443807e-09, -2.1443811e-09, 0.99619734)
+bones/10/scale = Vector3(1, 1.0000001, 1)
+bones/12/position = Vector3(-2.1104963e-05, 0.0012076548, 0.00052799174)
+bones/12/rotation = Quaternion(-3.106763e-08, 0.766025, 0.64281076, -3.348401e-08)
+bones/12/scale = Vector3(1, 1.0000001, 1.0000001)
+bones/13/position = Vector3(5.1348706e-14, 0.0005117841, -1.5106266e-09)
+bones/13/rotation = Quaternion(-1.4416926e-08, 0.7071069, 0.70710665, 5.3385072e-08)
+bones/13/scale = Vector3(1, 0.9999999, 0.99999994)
+bones/15/position = Vector3(3.843167e-13, 2.861021e-10, -1.525879e-09)
+bones/15/rotation = Quaternion(6.5217693e-09, -3.6593033e-08, 0.07574225, 0.9971274)
+bones/15/scale = Vector3(1.0000001, 1, 0.99999994)
+bones/17/position = Vector3(3.843167e-13, 2.861021e-10, -1.525879e-09)
+bones/17/rotation = Quaternion(1.3847633e-08, -5.902329e-08, -0.0757422, 0.9971274)
+bones/17/scale = Vector3(1.0000001, 1.0000001, 0.99999994)
+bones/19/position = Vector3(0.00023382678, 0.00071155996, 0.00038830005)
+bones/19/rotation = Quaternion(0.058020048, 0.7638245, 0.64096427, -0.048688464)
+bones/19/scale = Vector3(1.0000001, 0.9999998, 1.0000001)
+bones/20/position = Vector3(3.0645927e-11, 0.00020178063, 1.5076842e-09)
+bones/20/rotation = Quaternion(0.053557448, 0.7050756, 0.70507556, 0.053558398)
+bones/20/scale = Vector3(0.9999999, 1, 1)
+bones/22/position = Vector3(-0.00027603668, 0.00071155996, 0.00038830005)
+bones/22/rotation = Quaternion(-0.058020063, 0.7638245, 0.64096427, 0.04868848)
+bones/22/scale = Vector3(1.0000001, 0.9999998, 1.0000001)
+bones/23/position = Vector3(-3.064594e-11, 0.00020178063, 1.507993e-09)
+bones/23/rotation = Quaternion(-0.05355739, 0.7050756, 0.70507556, -0.053558324)
+bones/23/scale = Vector3(0.99999994, 1.0000001, 0.99999994)
+bones/25/position = Vector3(-2.1104965e-05, 0.00020382895, 0.0007585888)
+bones/25/rotation = Quaternion(-0.087125555, -2.0687672e-09, -1.2798147e-09, 0.99619734)
+bones/25/scale = Vector3(1, 1.0000001, 1)
+bones/27/position = Vector3(-2.12418e-05, 0.0005713412, -0.0006254889)
+bones/27/rotation = Quaternion(-0.6531669, -6.0141836e-10, -3.1275238e-09, 0.757214)
+bones/27/scale = Vector3(1, 0.9999999, 0.99999994)
+bones/29/position = Vector3(-2.12418e-05, 0.0012225844, -2.2216234e-05)
+bones/29/rotation = Quaternion(-0.5978453, -9.785819e-10, -3.3293748e-09, 0.80161154)
+bones/29/scale = Vector3(1, 1.0000001, 1)
+bones/31/position = Vector3(-2.1104963e-05, 0.0012076548, 0.00052799174)
+bones/31/rotation = Quaternion(0.05802004, 0.7638245, 0.64096427, -0.048688397)
+bones/31/scale = Vector3(1.0000001, 1, 1)
+bones/33/position = Vector3(-2.1104963e-05, 0.0012076548, 0.00052799174)
+bones/33/rotation = Quaternion(-0.058020335, 0.7638245, 0.6409643, 0.04868801)
+bones/33/scale = Vector3(1.0000002, 1.0000002, 1.0000002)
+bones/35/position = Vector3(0.0009815617, 0.0018009212, -0.00025977744)
+bones/35/rotation = Quaternion(0.03575636, -0.7045541, -0.032297786, 0.70801264)
+bones/36/position = Vector3(-2.3841835e-11, 1.5258786e-09, -1.3487475e-16)
+bones/36/rotation = Quaternion(-0.7321073, 0.010761172, 0.010010391, 0.6810308)
+bones/36/scale = Vector3(1, 1.0000001, 1)
+bones/37/position = Vector3(6.450148e-13, 0.0014555114, -9.467692e-10)
+bones/37/rotation = Quaternion(0.5247564, 0.4739522, 0.5105995, 0.48917088)
+bones/37/scale = Vector3(0.9999999, 0.99999964, 0.9999997)
+bones/38/position = Vector3(3.8146974e-10, 3.0517582e-09, -1.2807138e-17)
+bones/38/rotation = Quaternion(0.6429697, 0.2942617, 0.6317794, -0.3175765)
+bones/38/scale = Vector3(1, 1, 1)
+bones/39/position = Vector3(1.5284584e-05, 0.0014533811, -8.472295e-06)
+bones/39/rotation = Quaternion(-0.0017425267, 4.7980095e-05, -0.009038733, 0.9999576)
+bones/39/scale = Vector3(0.9999999, 0.9999999, 0.9999999)
+bones/40/position = Vector3(-4.1636093e-05, 0.0014573049, 1.3548807e-05)
+bones/40/rotation = Quaternion(0.030971613, 0.00028929426, -0.027821602, 0.99913293)
+bones/40/scale = Vector3(1.0000001, 1.0000002, 1.0000002)
+bones/41/position = Vector3(7.5011985e-06, 0.0014235073, -1.0372768e-05)
+bones/41/rotation = Quaternion(0.009776892, 0.00022464496, 0.014204538, 0.9998513)
+bones/41/scale = Vector3(0.9999999, 0.9999997, 0.9999997)
+bones/42/position = Vector3(2.9364788e-05, 0.0012972753, -1.4995409e-05)
+bones/42/rotation = Quaternion(-0.02729001, 0.00019651039, 0.015960656, 0.9995001)
+bones/42/scale = Vector3(1, 1.0000001, 0.99999994)
+bones/43/position = Vector3(2.0825473e-05, 0.00065512274, -0.00017607375)
+bones/43/rotation = Quaternion(-0.65144306, 0.007546185, -0.008787581, 0.75860906)
+bones/43/scale = Vector3(0.99999994, 1.0000001, 0.99999994)
+bones/45/position = Vector3(-0.0005230152, 0.0011633402, -0.00010017459)
+bones/45/rotation = Quaternion(-0.01823478, 0.0021732885, 0.09529576, 0.9952796)
+bones/45/scale = Vector3(0.99999994, 1, 1.0000001)
+bones/46/position = Vector3(5.4001307e-11, 0.00033498945, -5.604641e-10)
+bones/46/rotation = Quaternion(0.033155024, -0.006601403, -0.017528873, 0.9992747)
+bones/46/scale = Vector3(1, 0.9999999, 0.9999999)
+bones/47/position = Vector3(-2.755969e-10, 0.00029777462, 2.2544133e-09)
+bones/47/rotation = Quaternion(-0.03986681, 0.00831434, 0.026579984, 0.9988168)
+bones/47/scale = Vector3(0.9999999, 1, 1.0000001)
+bones/48/position = Vector3(3.7741318e-10, 0.00023042009, -2.6112497e-09)
+bones/48/rotation = Quaternion(0.9012137, -0.10510848, -0.04870504, 0.41760495)
+bones/48/scale = Vector3(0.9999999, 1, 1)
+bones/50/position = Vector3(-0.00024565682, 0.0011944497, 5.884192e-05)
+bones/50/rotation = Quaternion(-0.018012188, 0.0012169977, 0.044273928, 0.9988563)
+bones/50/scale = Vector3(1, 1, 1.0000001)
+bones/51/position = Vector3(8.122916e-12, 0.0004939015, 9.339577e-10)
+bones/51/rotation = Quaternion(0.006368724, -0.0006865546, -0.004372014, 0.9999699)
+bones/51/scale = Vector3(0.99999994, 1.0000001, 0.9999999)
+bones/52/position = Vector3(-8.2110145e-11, 0.00035482028, -1.3107133e-09)
+bones/52/rotation = Quaternion(-0.015395055, 0.0018309524, 0.015358605, 0.9997619)
+bones/52/scale = Vector3(1, 0.9999999, 0.99999994)
+bones/53/position = Vector3(6.322e-11, 0.00032077671, 1.7311238e-09)
+bones/53/rotation = Quaternion(0.9060752, -0.060677692, -0.027979473, 0.41780758)
+bones/53/scale = Vector3(1, 0.99999994, 1.0000002)
+bones/55/position = Vector3(6.8698995e-05, 0.0012166478, 0.00015362403)
+bones/55/rotation = Quaternion(-0.017232968, 5.2069205e-05, -0.02013995, 0.99964863)
+bones/56/position = Vector3(5.283336e-12, 0.0005345121, -1.653754e-09)
+bones/56/rotation = Quaternion(0.012704798, 0.00019021399, 0.0021547351, 0.999917)
+bones/56/scale = Vector3(1, 1.0000001, 1.0000001)
+bones/57/position = Vector3(-1.9487653e-11, 0.00038781323, 1.644541e-09)
+bones/57/rotation = Quaternion(0.012416069, 3.223142e-05, 0.010212959, 0.9998708)
+bones/57/scale = Vector3(0.9999999, 0.99999976, 1)
+bones/58/position = Vector3(-1.242521e-11, 0.00035623548, -2.7444694e-10)
+bones/58/rotation = Quaternion(0.8928702, -0.0033998273, -0.0017145802, 0.45029807)
+bones/58/scale = Vector3(1, 1.0000001, 1.0000002)
+bones/60/position = Vector3(0.00043469638, 0.0011154097, 0.00020820119)
+bones/60/rotation = Quaternion(-0.03334525, -0.0011787858, -0.05843549, 0.9977334)
+bones/60/scale = Vector3(1, 1, 1.0000002)
+bones/61/position = Vector3(6.450343e-11, 0.00052568124, 1.3020158e-09)
+bones/61/rotation = Quaternion(0.05331784, 0.0050537027, -0.0006642466, 0.9985646)
+bones/61/scale = Vector3(1.0000001, 1, 0.9999999)
+bones/62/position = Vector3(-4.0025552e-11, 0.0003831883, -1.0004123e-09)
+bones/62/rotation = Quaternion(0.0048631895, 0.0004196123, 0.0090979915, 0.9999467)
+bones/62/scale = Vector3(1, 0.99999994, 1)
+bones/63/position = Vector3(-1.552281e-11, 0.00034976666, 5.009218e-10)
+bones/63/rotation = Quaternion(0.8843433, 0.0340509, 0.017914042, 0.46524888)
+bones/63/scale = Vector3(1, 1, 0.9999999)
+bones/65/position = Vector3(0.0004451456, 0.00022481623, -0.0001852951)
+bones/65/rotation = Quaternion(0.059423007, 0.3606104, -0.31674427, 0.8752726)
+bones/65/scale = Vector3(1.0000001, 0.9999999, 0.9999999)
+bones/66/position = Vector3(1.6975168e-10, 0.00049054984, 8.315439e-10)
+bones/66/rotation = Quaternion(-0.044078257, 0.26207262, 0.034967028, 0.9634067)
+bones/66/scale = Vector3(1, 1, 1)
+bones/67/position = Vector3(2.3125855e-10, 0.00044174367, -3.3712286e-10)
+bones/67/rotation = Quaternion(-0.061797246, 0.014736188, -0.12874232, 0.989641)
+bones/67/scale = Vector3(1, 0.9999998, 0.99999994)
+bones/68/position = Vector3(-1.7277784e-09, 0.0004870958, -3.9725576e-10)
+bones/68/rotation = Quaternion(0.65590346, -0.014339061, 0.68840384, 0.30933014)
+bones/68/scale = Vector3(1, 1.0000001, 0.99999994)
+bones/70/position = Vector3(5.272989e-11, 0.0010041469, -8.0586954e-10)
+bones/70/rotation = Quaternion(0.63743913, 0.3060577, 0.6301785, 0.32074144)
+bones/70/scale = Vector3(1.0000001, 1, 0.99999994)
+bones/72/position = Vector3(-7.529858e-12, 8.5874585e-10, -1.2612718e-09)
+bones/72/rotation = Quaternion(0.6236065, 0.33333904, 0.6265055, 0.3278582)
+bones/72/scale = Vector3(1, 1, 1)
+bones/74/position = Vector3(-7.529858e-12, 8.5874585e-10, -1.2612718e-09)
+bones/74/rotation = Quaternion(0.6236065, 0.33333904, 0.6265055, 0.3278582)
+bones/74/scale = Vector3(1, 1, 1)
+bones/76/position = Vector3(-7.529858e-12, 8.5874585e-10, -1.2612718e-09)
+bones/76/rotation = Quaternion(0.6236064, 0.33333895, 0.6265056, 0.3278582)
+bones/76/scale = Vector3(1, 1.0000001, 0.9999999)
+bones/78/position = Vector3(-6.316913e-06, 0.0005096698, -1.8319373e-05)
+bones/78/rotation = Quaternion(0.62212497, 0.33609593, 0.6341881, 0.3127387)
+bones/78/scale = Vector3(0.99999976, 0.9999995, 0.9999996)
+bones/80/position = Vector3(3.242714e-05, 0.0011105826, -1.5247791e-05)
+bones/80/rotation = Quaternion(0.622125, 0.33609605, 0.634188, 0.31273875)
+bones/80/scale = Vector3(1.0000001, 0.9999998, 1.0000001)
+bones/82/position = Vector3(4.3304567e-06, 0.0017830408, -3.7952227e-06)
+bones/82/rotation = Quaternion(0.6221249, 0.33609602, 0.63418806, 0.31273872)
+bones/82/scale = Vector3(0.9999998, 0.99999994, 1)
+bones/84/position = Vector3(7.5011985e-06, 0.0014235073, -1.0372768e-05)
+bones/84/rotation = Quaternion(0.62212485, 0.33609602, 0.6341883, 0.31273848)
+bones/84/scale = Vector3(0.9999998, 0.9999999, 1.0000001)
+bones/86/position = Vector3(7.5011985e-06, 0.0014235073, -1.0372768e-05)
+bones/86/rotation = Quaternion(0.6221248, 0.3360959, 0.6341884, 0.31273842)
+bones/86/scale = Vector3(0.99999976, 0.9999999, 0.99999976)
+bones/88/position = Vector3(7.5011985e-06, 0.0014235073, -1.0372768e-05)
+bones/88/rotation = Quaternion(0.62212473, 0.33609593, 0.6341884, 0.31273848)
+bones/88/scale = Vector3(0.99999976, 0.9999996, 0.9999997)
+bones/90/position = Vector3(-4.8468233e-11, -3.6421308e-10, 1.6664706e-09)
+bones/90/rotation = Quaternion(0.6408058, 0.2989449, 0.6351665, 0.31074652)
+bones/90/scale = Vector3(1.0000002, 1.0000004, 1.0000002)
+bones/92/position = Vector3(-4.8468233e-11, -3.6421308e-10, 1.6664706e-09)
+bones/92/rotation = Quaternion(0.6408057, 0.2989447, 0.6351669, 0.31074616)
+bones/92/scale = Vector3(1.0000002, 1.0000001, 0.9999999)
+bones/94/position = Vector3(-4.8468233e-11, -3.6421308e-10, 1.6664706e-09)
+bones/94/rotation = Quaternion(0.6408058, 0.2989448, 0.63516665, 0.31074622)
+bones/94/scale = Vector3(1.0000002, 1.0000002, 1.0000004)
+bones/96/position = Vector3(1.4745105e-05, 0.00045688564, -6.1334885e-07)
+bones/96/scale = Vector3(0.9999998, 0.9999997, 0.99999994)
+bones/98/position = Vector3(3.9729504e-05, 0.0010898997, -9.563229e-06)
+bones/98/rotation = Quaternion(0.6429697, 0.2942617, 0.6317794, 0.3175765)
+bones/98/scale = Vector3(1, 1, 1.0000001)
+bones/100/position = Vector3(2.0805193e-05, 0.0017238181, -7.66204e-06)
+bones/100/rotation = Quaternion(0.64296985, 0.29426163, 0.6317793, 0.31757632)
+bones/100/scale = Vector3(1.0000001, 1, 1.0000004)
+bones/102/position = Vector3(1.5284584e-05, 0.0014533811, -8.472295e-06)
+bones/102/rotation = Quaternion(0.6429697, 0.29426175, 0.6317792, 0.3175767)
+bones/102/scale = Vector3(0.9999998, 0.99999976, 0.99999994)
+bones/104/position = Vector3(1.5284584e-05, 0.0014533811, -8.472295e-06)
+bones/104/rotation = Quaternion(0.6429696, 0.2942617, 0.63177955, 0.31757635)
+bones/104/scale = Vector3(0.9999999, 0.9999999, 0.99999994)
+bones/106/position = Vector3(1.5284584e-05, 0.0014533811, -8.472295e-06)
+bones/106/rotation = Quaternion(0.6429697, 0.29426172, 0.6317794, 0.3175765)
+bones/106/scale = Vector3(1, 0.99999994, 1.0000001)
+bones/108/position = Vector3(-2.3841835e-11, 1.5258786e-09, -1.3487475e-16)
+bones/108/rotation = Quaternion(4.5939128e-08, 0.7071068, 2.1664976e-08, 0.7071067)
+bones/108/scale = Vector3(0.99999994, 0.9999998, 0.99999994)
+bones/110/position = Vector3(-0.00097345683, 0.0017909097, -0.0002506864)
+bones/110/rotation = Quaternion(0.03575636, -0.7045541, -0.032297794, 0.70801264)
+bones/110/scale = Vector3(1, 0.99999994, 1)
+bones/111/position = Vector3(1.12485975e-17, 1.525879e-09, -1.3379055e-16)
+bones/111/rotation = Quaternion(0.7314204, -0.0104487995, 0.009739719, 0.68177724)
+bones/111/scale = Vector3(1, 0.99999994, 1.0000002)
+bones/112/position = Vector3(-1.15453185e-11, 0.0014975998, -5.7745325e-10)
+bones/112/rotation = Quaternion(0.51030535, -0.48947778, 0.5240793, -0.47470093)
+bones/112/scale = Vector3(1, 1, 0.9999999)
+bones/113/position = Vector3(-1.9073489e-10, -1.5258786e-09, -1.1920937e-11)
+bones/113/rotation = Quaternion(0.63295585, -0.3152251, 0.6418701, 0.2966527)
+bones/113/scale = Vector3(1.0000001, 1.0000001, 0.99999994)
+bones/114/position = Vector3(7.719116e-06, 0.0014533523, 8.4691565e-06)
+bones/114/rotation = Quaternion(0.0017426566, -3.9636856e-05, -0.006416265, 0.9999779)
+bones/114/scale = Vector3(1.0000001, 1, 1)
+bones/115/position = Vector3(-2.6417814e-05, 0.0014569066, -1.3545672e-05)
+bones/115/rotation = Quaternion(-0.023547597, -0.00011092505, -0.021005124, 0.999502)
+bones/116/position = Vector3(5.0528115e-06, 0.0014206879, 1.2274951e-05)
+bones/116/rotation = Quaternion(-0.010142462, -0.00011412068, 0.014471507, 0.99984384)
+bones/116/scale = Vector3(0.9999999, 0.99999994, 0.9999998)
+bones/117/position = Vector3(3.235746e-05, 0.0012921343, 1.393885e-05)
+bones/117/rotation = Quaternion(0.0040182606, 1.0420807e-05, -0.005786413, 0.9999752)
+bones/117/scale = Vector3(1, 1, 1)
+bones/118/position = Vector3(1.2615537e-07, 0.00066085934, 0.00017531104)
+bones/118/rotation = Quaternion(0.6539548, 0.0027302387, 0.0031585821, 0.7565221)
+bones/118/scale = Vector3(1, 0.99999994, 1.0000001)
+bones/120/position = Vector3(-0.00054961233, 0.0011496317, 9.713051e-05)
+bones/120/rotation = Quaternion(0.034397088, -0.003491292, 0.10921705, 0.9934165)
+bones/120/scale = Vector3(1.0000001, 1.0000001, 1.0000001)
+bones/121/position = Vector3(-3.7738472e-11, 0.0003347411, 4.96344e-10)
+bones/121/rotation = Quaternion(-0.033184357, 0.006482672, -0.017713752, 0.9992713)
+bones/121/scale = Vector3(0.99999994, 0.9999999, 0.9999999)
+bones/122/position = Vector3(-1.1611617e-10, 0.00029757112, 2.2557172e-09)
+bones/122/rotation = Quaternion(0.039897993, -0.008186854, 0.027164936, 0.9988009)
+bones/122/scale = Vector3(0.99999994, 0.99999976, 0.9999999)
+bones/123/position = Vector3(3.45787e-10, 0.0002302814, -9.908829e-10)
+bones/123/rotation = Quaternion(0.90135145, -0.10392484, 0.04815685, -0.41766745)
+bones/123/scale = Vector3(1, 1, 1.0000002)
+bones/125/position = Vector3(-0.00027745301, 0.001194566, -6.05893e-05)
+bones/125/rotation = Quaternion(0.034222275, -0.0017439404, 0.059193034, 0.99765825)
+bones/125/scale = Vector3(0.99999994, 1, 1)
+bones/126/position = Vector3(4.067542e-11, 0.0004938188, 2.5035214e-09)
+bones/126/rotation = Quaternion(-0.0063756485, 0.0006762428, -0.004512296, 0.99996924)
+bones/126/scale = Vector3(0.99999994, 1.0000001, 1)
+bones/127/position = Vector3(-1.2764574e-10, 0.00035475098, -4.698826e-10)
+bones/127/rotation = Quaternion(0.01539615, -0.0017876651, 0.014438649, 0.99977565)
+bones/127/scale = Vector3(0.99999994, 1, 1.0000001)
+bones/128/position = Vector3(1.9381172e-10, 0.00032061836, 1.3006237e-09)
+bones/128/rotation = Quaternion(0.90618426, -0.058999628, 0.027206121, -0.41786242)
+bones/128/scale = Vector3(0.99999994, 0.99999976, 0.9999999)
+bones/130/position = Vector3(-6.646278e-12, 0.0010468612, -8.747474e-10)
+bones/130/rotation = Quaternion(0.6300324, -0.3210282, 0.62732995, -0.3262778)
+bones/130/scale = Vector3(1.0000001, 1.0000001, 1.0000002)
+bones/132/position = Vector3(3.139724e-05, 0.0012296798, -0.0001543667)
+bones/132/rotation = Quaternion(0.03344369, 0.00041941536, -0.0041888137, 0.9994317)
+bones/132/scale = Vector3(0.99999994, 1.0000001, 1)
+bones/133/position = Vector3(3.92994e-11, 0.00053451007, 4.711061e-10)
+bones/133/rotation = Quaternion(-0.012700556, -0.0001857647, 0.0021056174, 0.9999171)
+bones/133/scale = Vector3(0.9999999, 1.0000001, 1)
+bones/134/position = Vector3(-2.4417022e-11, 0.00038781328, -7.7471857e-10)
+bones/134/rotation = Quaternion(-0.012442782, -3.1551215e-05, 0.009980545, 0.99987274)
+bones/135/position = Vector3(-1.7926216e-11, 0.00035623382, 8.204391e-10)
+bones/135/rotation = Quaternion(0.8928626, -0.0033224083, 0.0016758082, -0.45031378)
+bones/135/scale = Vector3(1.0000001, 0.9999998, 0.9999996)
+bones/137/position = Vector3(0.00042078123, 0.0011662892, -0.00021505504)
+bones/137/rotation = Quaternion(0.04950076, 0.0025087218, -0.04222524, 0.99787796)
+bones/137/scale = Vector3(1, 1, 1)
+bones/138/position = Vector3(-2.2544588e-10, 0.00052563567, 2.3962685e-09)
+bones/138/rotation = Quaternion(-0.05331919, -0.004995796, -0.00049334584, 0.9985649)
+bones/138/scale = Vector3(0.9999999, 1.0000002, 1.0000001)
+bones/139/position = Vector3(-3.9081828e-11, 0.0003831399, -1.3088683e-09)
+bones/139/rotation = Quaternion(-0.0048657455, -0.000414882, 0.00884313, 0.999949)
+bones/139/scale = Vector3(1.0000001, 0.9999998, 0.9999998)
+bones/140/position = Vector3(8.5060736e-11, 0.00034974556, -1.3578071e-09)
+bones/140/rotation = Quaternion(0.8843562, 0.03372403, -0.01774194, -0.46525478)
+bones/140/scale = Vector3(0.99999994, 1, 0.99999994)
+bones/142/position = Vector3(0.00044445257, 0.00023838798, 0.00016528706)
+bones/142/rotation = Quaternion(-0.05046824, -0.34835964, -0.30632064, 0.8844581)
+bones/142/scale = Vector3(1, 1, 0.99999994)
+bones/143/position = Vector3(8.889359e-10, 0.0004917045, 1.4069843e-09)
+bones/143/rotation = Quaternion(0.052711174, -0.26744932, 0.025092706, 0.9618018)
+bones/143/scale = Vector3(1.0000001, 0.99999994, 1)
+bones/144/position = Vector3(2.5376445e-10, 0.0004417469, 5.155977e-10)
+bones/144/rotation = Quaternion(0.2843521, -0.053975664, -0.15059556, 0.9452785)
+bones/144/scale = Vector3(0.9999999, 1, 0.99999994)
+bones/145/position = Vector3(-5.6187927e-10, 0.0004890926, 3.528688e-11)
+bones/145/rotation = Quaternion(0.70081264, -0.15599081, -0.6834309, -0.13210131)
+bones/145/scale = Vector3(1.0000008, 1.0000005, 1.0000002)
+bones/147/position = Vector3(4.9540593e-12, -3.1227154e-10, 2.1912691e-10)
+bones/147/rotation = Quaternion(0.6268546, -0.32719, 0.62790585, -0.325168)
+bones/147/scale = Vector3(1.0000001, 0.99999976, 0.99999976)
+bones/149/position = Vector3(4.9540593e-12, -3.1227154e-10, 2.1912691e-10)
+bones/149/rotation = Quaternion(0.6268542, -0.32719043, 0.627906, -0.3251681)
+bones/149/scale = Vector3(1.0000002, 1.0000001, 1.0000002)
+bones/151/position = Vector3(4.9540593e-12, -3.1227154e-10, 2.1912691e-10)
+bones/151/rotation = Quaternion(0.62685466, -0.32719, 0.62790585, -0.32516795)
+bones/151/scale = Vector3(1.0000001, 0.99999994, 1)
+bones/153/position = Vector3(-1.0486357e-05, 0.0005085196, 2.3034767e-05)
+bones/153/rotation = Quaternion(0.63471806, -0.31166187, 0.6264921, -0.32788342)
+bones/153/scale = Vector3(0.99999994, 1, 1.0000001)
+bones/155/position = Vector3(2.8890225e-05, 0.0011079562, 1.8733961e-05)
+bones/155/rotation = Quaternion(0.63471794, -0.31166184, 0.6264922, -0.3278835)
+bones/155/scale = Vector3(0.99999976, 0.9999997, 0.9999996)
+bones/157/position = Vector3(2.2537324e-06, 0.0017795685, 4.957669e-06)
+bones/157/rotation = Quaternion(0.63471806, -0.31166184, 0.62649214, -0.32788336)
+bones/157/scale = Vector3(1, 1, 1.0000001)
+bones/159/position = Vector3(5.0528115e-06, 0.0014206879, 1.2274951e-05)
+bones/159/rotation = Quaternion(0.634718, -0.3116618, 0.62649226, -0.32788336)
+bones/159/scale = Vector3(1, 1, 1)
+bones/161/position = Vector3(5.0528115e-06, 0.0014206879, 1.2274951e-05)
+bones/161/rotation = Quaternion(0.63471764, -0.31166217, 0.6264923, -0.32788357)
+bones/161/scale = Vector3(0.9999998, 1, 0.99999976)
+bones/163/position = Vector3(5.0528115e-06, 0.0014206879, 1.2274951e-05)
+bones/163/rotation = Quaternion(0.63471794, -0.31166187, 0.62649214, -0.3278835)
+bones/163/scale = Vector3(0.9999998, 0.99999976, 0.9999997)
+bones/165/position = Vector3(-1.3552527e-20, 0, 3.469447e-18)
+bones/165/rotation = Quaternion(0.6355068, -0.3100502, 0.6404767, -0.29964906)
+bones/165/scale = Vector3(1.0000002, 1.0000001, 1.0000002)
+bones/167/position = Vector3(-1.3552527e-20, 0, 3.469447e-18)
+bones/167/rotation = Quaternion(0.6355069, -0.31004992, 0.6404767, -0.299649)
+bones/167/scale = Vector3(1.0000001, 1, 0.9999997)
+bones/169/position = Vector3(-1.3552527e-20, 0, 3.469447e-18)
+bones/169/rotation = Quaternion(0.63550663, -0.31005034, 0.64047676, -0.29964918)
+bones/169/scale = Vector3(1.0000001, 1, 0.9999999)
+bones/171/position = Vector3(1.2705048e-05, 0.0004582797, 6.035581e-07)
+bones/171/rotation = Quaternion(0.6329558, -0.3152251, 0.6418702, -0.29665276)
+bones/171/scale = Vector3(1, 0.99999994, 0.9999997)
+bones/173/position = Vector3(3.4186087e-05, 0.0010909811, 9.5548285e-06)
+bones/173/rotation = Quaternion(0.6329558, -0.3152251, 0.6418701, -0.29665276)
+bones/173/scale = Vector3(0.99999994, 1, 0.9999999)
+bones/175/position = Vector3(1.1752627e-05, 0.0017242513, 7.658138e-06)
+bones/175/rotation = Quaternion(0.63295585, -0.31522506, 0.6418701, -0.2966527)
+bones/175/scale = Vector3(1.0000002, 1.0000002, 1.0000001)
+bones/177/position = Vector3(7.719116e-06, 0.0014533523, 8.4691565e-06)
+bones/177/rotation = Quaternion(0.6329558, -0.3152251, 0.6418702, -0.29665273)
+bones/177/scale = Vector3(0.99999994, 0.99999994, 0.9999997)
+bones/179/position = Vector3(7.719116e-06, 0.0014533523, 8.4691565e-06)
+bones/179/rotation = Quaternion(0.632956, -0.31522503, 0.64186996, -0.2966527)
+bones/179/scale = Vector3(1.0000001, 1.0000002, 1.0000004)
+bones/181/position = Vector3(7.719116e-06, 0.0014533523, 8.4691565e-06)
+bones/181/rotation = Quaternion(0.6329557, -0.3152252, 0.6418702, -0.29665273)
+bones/181/scale = Vector3(1.0000001, 0.9999999, 0.99999994)
+bones/183/position = Vector3(1.12485975e-17, 1.525879e-09, -1.3379055e-16)
+bones/183/rotation = Quaternion(1.0223493e-08, 0.70710677, -8.916089e-09, 0.70710677)
+bones/183/scale = Vector3(1, 1, 1)
+bones/185/position = Vector3(0.0009815617, 0.0018009212, -0.00025977744)
+bones/185/rotation = Quaternion(0.048121568, 0.0024456247, 0.0024456703, 0.9988355)
+bones/185/scale = Vector3(0.99999994, 1, 1)
+bones/187/position = Vector3(-0.00097345683, 0.0017909097, -0.0002506864)
+bones/187/rotation = Quaternion(0.048121575, 0.0024455802, 0.0024456251, 0.9988355)
+bones/187/scale = Vector3(0.99999994, 0.99999994, 1)
+bones/189/position = Vector3(2.6047215e-05, 0.0058426745, -0.0006433283)
+bones/189/rotation = Quaternion(-0.061386693, -0.0004015079, -0.0004015071, 0.99811393)
+bones/189/scale = Vector3(0.9999999, 0.99999976, 1.0000001)
+bones/190/position = Vector3(-2.5631261e-05, -0.016223744, -0.00019169135)
+bones/190/rotation = Quaternion(-7.171232e-08, -2.0008871e-11, -1.4988488e-09, 1)
+bones/190/scale = Vector3(1, 1.0000001, 1)
+bones/192/position = Vector3(1.3212043e-07, 0.0016552097, 1.1263165e-05)
+bones/192/scale = Vector3(0.9999999, 0.9999997, 0.9999998)
+bones/193/position = Vector3(0.0010691048, -0.0013891817, -0.000102881866)
+bones/193/rotation = Quaternion(-1.8627182e-09, 6.94181e-19, -2.9103834e-11, 1)
+bones/193/scale = Vector3(1, 1.0000001, 1.0000001)
+bones/194/position = Vector3(0, 0, 1.0842022e-19)
+bones/194/rotation = Quaternion(0.99962443, -0.0034199443, -0.0034200882, -0.026974719)
+bones/194/scale = Vector3(0.99999994, 0.99999994, 1.000002)
+bones/195/position = Vector3(-1.3025241e-11, 0.0048880973, 3.985431e-11)
+bones/195/rotation = Quaternion(0.03366846, 0.0048068822, -0.0053102626, 0.9994074)
+bones/195/scale = Vector3(0.99999994, 0.99999994, 1.0000001)
+bones/196/position = Vector3(-2.190876e-11, 0.004585383, -1.1842466e-10)
+bones/196/rotation = Quaternion(-0.5688761, 0.012040432, -0.015594298, 0.82218724)
+bones/196/scale = Vector3(0.99999994, 0.9999999, 1)
+bones/197/position = Vector3(-1.051582e-12, 0.002457099, -1.2969473e-09)
+bones/197/rotation = Quaternion(-0.85511076, -0.0152525455, -0.015252628, 0.5179964)
+bones/197/scale = Vector3(1.0000002, 1, 1.0000002)
+bones/199/position = Vector3(-5.700523e-06, 0.0017126406, 0.0001324204)
+bones/199/rotation = Quaternion(-0.2001802, -0.025717163, 0.0018666364, 0.97941977)
+bones/199/scale = Vector3(1.0000002, 1.0000002, 0.9999999)
+bones/201/position = Vector3(-0.0009497356, -0.0013778376, -0.000102881866)
+bones/201/rotation = Quaternion(-1.8627182e-09, 6.94181e-19, -2.9103834e-11, 1)
+bones/201/scale = Vector3(1, 1.0000001, 1.0000001)
+bones/202/position = Vector3(0, 0, 0)
+bones/202/rotation = Quaternion(0.9996969, -0.004482159, -0.0044822986, -0.023788039)
+bones/202/scale = Vector3(1, 1, 1.0000013)
+bones/203/position = Vector3(1.12715205e-10, 0.004898038, -4.2368605e-11)
+bones/203/rotation = Quaternion(0.040508885, -0.0032255617, 0.0030107137, 0.9991694)
+bones/203/scale = Vector3(0.99999994, 1.0000001, 1.0000001)
+bones/204/position = Vector3(-1.09311143e-10, 0.0045890626, 7.388157e-11)
+bones/204/rotation = Quaternion(-0.56800795, -0.005506449, 0.015503799, 0.8228586)
+bones/204/scale = Vector3(1, 0.99999994, 0.9999998)
+bones/205/position = Vector3(-3.1965854e-11, 0.0024687906, -2.4928953e-10)
+bones/205/rotation = Quaternion(-0.857454, 0.017052062, 0.017052114, 0.5139952)
+bones/205/scale = Vector3(1.0000001, 1.0000002, 1.0000004)
+bones/207/position = Vector3(6.377919e-06, 0.0017296722, 0.00013467662)
+bones/207/rotation = Quaternion(-0.20165578, 0.01983044, 4.839877e-05, 0.9792557)
+bones/207/scale = Vector3(1, 1, 0.99999994)
+bones/209/position = Vector3(9.666878e-07, -0.0009108422, 0.001138111)
+bones/209/rotation = Quaternion(0.99995583, -7.117354e-11, -6.660984e-13, 0.009397246)
+bones/209/scale = Vector3(1, 1, 0.99999994)
+bones/210/position = Vector3(1.9741387e-14, 0.0008668593, 2.673163e-11)
+bones/210/rotation = Quaternion(0.023879264, -3.0758897e-13, -1.2865027e-11, 0.99971485)
+bones/211/position = Vector3(-3.2838812e-21, 0.00087695045, -2.4113425e-10)
+bones/211/rotation = Quaternion(0.033297885, 9.416171e-20, 9.324926e-19, 0.99944544)
+bones/211/scale = Vector3(1, 1.0000001, 1.0000002)
+bones/212/position = Vector3(-2.2737367e-17, 0.0008731839, 2.6252164e-10)
+bones/212/rotation = Quaternion(0.044379923, -1.106246e-18, 1.06054183e-19, 0.99901474)
+bones/212/scale = Vector3(1, 1.0000001, 1.0000001)
+bones/213/position = Vector3(3.4106053e-17, 0.0008591113, -9.722003e-11)
+bones/213/rotation = Quaternion(0.99575424, 2.1921231e-18, -4.0879387e-19, 0.092051856)
+bones/213/scale = Vector3(1, 0.99999994, 1.0000073)
+bones/215/position = Vector3(0.00038724105, -0.00090813526, 0.0010750026)
+bones/215/rotation = Quaternion(0.99985933, 0.009913045, 0.009912965, 0.009209082)
+bones/215/scale = Vector3(1.0000004, 1.0000001, 1.0000004)
+bones/216/position = Vector3(5.1760176e-12, 0.0008617444, 1.7750343e-10)
+bones/216/rotation = Quaternion(0.022872852, -0.004831761, 0.0051929904, 0.9997132)
+bones/217/position = Vector3(-3.477917e-11, 0.0008749791, -4.1456535e-10)
+bones/217/rotation = Quaternion(0.031664506, -0.0029429258, 0.0033391507, 0.99948865)
+bones/218/position = Vector3(4.0072997e-11, 0.00087393814, 3.7594972e-10)
+bones/218/rotation = Quaternion(0.041976087, -0.0013609894, 0.0016447864, 0.9991163)
+bones/218/scale = Vector3(1.0000001, 1, 0.99999994)
+bones/219/position = Vector3(4.846302e-11, 0.00086173194, -3.6483352e-10)
+bones/219/rotation = Quaternion(0.99618936, 0.00024498106, 0.00024499168, 0.08721616)
+bones/219/scale = Vector3(0.9999998, 0.99999994, 0.9999912)
+bones/221/position = Vector3(0.0007357041, -0.0008975526, 0.0008924033)
+bones/221/rotation = Quaternion(0.99959946, 0.019098487, 0.019098306, 0.008451781)
+bones/221/scale = Vector3(1.0000008, 1.0000001, 1.0000002)
+bones/222/position = Vector3(1.5255862e-10, 0.00085036416, 7.102468e-11)
+bones/222/rotation = Quaternion(0.019790953, -0.009415968, 0.010007978, 0.9997097)
+bones/222/scale = Vector3(0.99999994, 0.99999976, 0.99999994)
+bones/223/position = Vector3(-1.9344162e-10, 0.00087079714, -7.372735e-11)
+bones/223/rotation = Quaternion(0.02694492, -0.0057092817, 0.0063520996, 0.99960047)
+bones/223/scale = Vector3(0.99999994, 1.0000001, 1.0000001)
+bones/224/position = Vector3(1.2382377e-10, 0.00087611977, 6.45453e-11)
+bones/224/rotation = Quaternion(0.0352398, -0.0026453265, 0.003101831, 0.9993706)
+bones/224/scale = Vector3(0.99999994, 0.9999999, 0.9999999)
+bones/225/position = Vector3(7.840203e-12, 0.00086833385, -1.2657556e-10)
+bones/225/rotation = Quaternion(0.99729663, 0.00046788756, 0.00046786948, 0.073478006)
+bones/227/position = Vector3(0.0010122459, -0.00059830793, -0.00075603416)
+bones/227/rotation = Quaternion(0.9990115, 0.021424742, 0.021426937, -0.03252524)
+bones/227/scale = Vector3(1.000003, 1.0000004, 1.0000063)
+bones/228/position = Vector3(5.601451e-11, 0.0010024881, 3.480901e-11)
+bones/228/rotation = Quaternion(-0.0051384885, -0.009492151, 0.009903198, 0.9998927)
+bones/228/scale = Vector3(1, 0.99999964, 0.9999998)
+bones/229/position = Vector3(6.0400678e-12, 0.00094471104, -8.994774e-12)
+bones/229/rotation = Quaternion(-0.0049583144, -0.0069838427, 0.007257807, 0.999937)
+bones/229/scale = Vector3(0.99999994, 1, 0.99999994)
+bones/230/position = Vector3(-1.942341e-11, 0.0008902742, -2.068378e-13)
+bones/230/rotation = Quaternion(-0.0048413896, -0.0038386416, 0.003969275, 0.999973)
+bones/230/scale = Vector3(1, 1, 1.0000001)
+bones/231/position = Vector3(1.7371812e-11, 0.0008388868, -7.724914e-12)
+bones/231/rotation = Quaternion(0.99984455, 0.0007015622, 0.00070144114, 0.017602904)
+bones/231/scale = Vector3(1, 1.0000001, 1.0000007)
+bones/233/position = Vector3(0.000735704, -0.0005194818, -0.0009872626)
+bones/233/rotation = Quaternion(0.9988881, 0.014430354, 0.01443292, -0.042498317)
+bones/233/scale = Vector3(1.0000018, 1.0000001, 1.0000142)
+bones/234/position = Vector3(6.348105e-11, 0.0010711481, 3.8887733e-11)
+bones/234/rotation = Quaternion(-0.005549736, -0.0060687456, 0.0064406614, 0.99994546)
+bones/234/scale = Vector3(0.9999999, 1, 1)
+bones/235/position = Vector3(-1.2124425e-10, 0.0009759165, 1.1386742e-10)
+bones/235/rotation = Quaternion(-0.0058430005, -0.004723382, 0.0049868333, 0.99995935)
+bones/235/scale = Vector3(0.99999994, 0.99999994, 0.99999994)
+bones/236/position = Vector3(1.8407908e-12, 0.0008907402, -1.12868374e-10)
+bones/236/rotation = Quaternion(-0.006085843, -0.0027291656, 0.0028628097, 0.99997365)
+bones/236/scale = Vector3(1.0000001, 0.99999994, 0.99999994)
+bones/237/position = Vector3(5.369292e-11, 0.00081547437, 2.4187896e-11)
+bones/237/rotation = Quaternion(0.99968624, 0.0005206006, 0.0005203755, 0.025036486)
+bones/237/scale = Vector3(1, 0.9999999, 1.0000015)
+bones/239/position = Vector3(0.0003872409, -0.00046368575, -0.0011346772)
+bones/239/rotation = Quaternion(0.99878484, 0.007203082, 0.007204881, -0.04821917)
+bones/239/scale = Vector3(1.0000007, 1.0000004, 1.000022)
+bones/240/position = Vector3(-6.174862e-11, 0.0011221077, 1.4429301e-10)
+bones/240/rotation = Quaternion(-0.0054220348, -0.002919494, 0.0031335175, 0.99997616)
+bones/240/scale = Vector3(0.9999999, 0.9999998, 0.99999994)
+bones/241/position = Vector3(8.1039966e-11, 0.0009990411, -1.6475626e-10)
+bones/241/rotation = Quaternion(-0.0060429117, -0.0023601362, 0.0025185857, 0.9999758)
+bones/241/scale = Vector3(1, 0.99999994, 0.9999998)
+bones/242/position = Vector3(-5.181526e-11, 0.00089093583, 4.8942135e-12)
+bones/242/rotation = Quaternion(-0.00659573, -0.0014133843, 0.0014975303, 0.99997616)
+bones/242/scale = Vector3(1, 1.0000001, 0.99999994)
+bones/243/position = Vector3(4.8533077e-11, 0.0007977542, -1.327603e-10)
+bones/243/rotation = Quaternion(0.9995446, 0.00027841594, 0.00027824857, 0.030173985)
+bones/243/scale = Vector3(1, 1, 1.0000033)
+bones/245/position = Vector3(9.664599e-07, -0.0004435205, -0.0011852839)
+bones/245/rotation = Quaternion(0.998746, -6.044898e-11, 4.0070586e-12, -0.050064575)
+bones/245/scale = Vector3(1, 1.0000004, 1.000025)
+bones/246/position = Vector3(4.6939276e-14, 0.00114091, 8.403576e-11)
+bones/246/rotation = Quaternion(-0.005310616, 1.5571235e-14, -2.9286564e-12, 0.9999859)
+bones/246/scale = Vector3(1, 0.9999998, 1)
+bones/247/position = Vector3(1.3487245e-21, 0.0010075691, 1.01203775e-10)
+bones/247/rotation = Quaternion(-0.006038748, -7.033827e-21, -2.543955e-18, 0.99998176)
+bones/247/scale = Vector3(1, 1.0000001, 0.9999999)
+bones/248/position = Vector3(-6.4623485e-27, 0.0008909859, -9.969319e-11)
+bones/248/rotation = Quaternion(-0.006706329, 1.7185678e-19, 2.2138358e-18, 0.9999775)
+bones/249/position = Vector3(0, 0.0007911622, -1.3073194e-10)
+bones/249/rotation = Quaternion(0.9994871, -2.2170293e-18, 1.4221344e-19, 0.03202354)
+bones/249/scale = Vector3(1, 1.0000001, 1.0000045)
+bones/251/position = Vector3(-0.000385308, -0.00046368575, -0.0011346772)
+bones/251/rotation = Quaternion(0.99878484, -0.0072030663, -0.0072048814, -0.04821914)
+bones/251/scale = Vector3(1.0000006, 1.0000002, 1.000022)
+bones/252/position = Vector3(9.771818e-11, 0.0011221077, 4.7703378e-12)
+bones/252/rotation = Quaternion(-0.0054220203, 0.0029194772, -0.0031334835, 0.99997616)
+bones/252/scale = Vector3(0.99999994, 0.9999997, 1)
+bones/253/position = Vector3(-1.2442383e-10, 0.0009990429, -1.179104e-10)
+bones/253/rotation = Quaternion(-0.006042906, 0.0023601525, -0.0025186054, 0.9999758)
+bones/253/scale = Vector3(1, 1, 0.9999999)
+bones/254/position = Vector3(5.9915235e-14, 0.00089093513, 8.578866e-11)
+bones/254/rotation = Quaternion(-0.0065957136, 0.0014133847, -0.0014975297, 0.99997616)
+bones/254/scale = Vector3(0.9999999, 0.99999994, 0.9999998)
+bones/255/position = Vector3(4.6700938e-11, 0.00079775363, 6.0169994e-11)
+bones/255/rotation = Quaternion(0.9995446, -0.00027841606, -0.0002782485, 0.030173978)
+bones/255/scale = Vector3(1.0000001, 1, 1.0000033)
+bones/257/position = Vector3(-0.0007337712, -0.0005194818, -0.0009872623)
+bones/257/rotation = Quaternion(0.9988881, -0.014430351, -0.014432943, -0.04249835)
+bones/257/scale = Vector3(1.0000018, 1.0000001, 1.0000142)
+bones/258/position = Vector3(-2.2981343e-11, 0.0010711466, 4.5198415e-13)
+bones/258/rotation = Quaternion(-0.005549776, 0.006068764, -0.006440657, 0.99994546)
+bones/258/scale = Vector3(0.9999999, 0.99999994, 0.9999999)
+bones/259/position = Vector3(4.0326423e-11, 0.0009759173, 1.9549173e-10)
+bones/259/rotation = Quaternion(-0.005843011, 0.0047233794, -0.0049868324, 0.99995935)
+bones/259/scale = Vector3(1, 1.0000002, 1)
+bones/260/position = Vector3(5.1366224e-11, 0.0008907409, -7.9165056e-11)
+bones/260/rotation = Quaternion(-0.0060858484, 0.002729167, -0.0028628102, 0.99997365)
+bones/260/scale = Vector3(0.99999994, 0.99999994, 0.99999994)
+bones/261/position = Vector3(-1.0186862e-10, 0.0008154743, -3.2942985e-11)
+bones/261/rotation = Quaternion(0.99968624, -0.00052060036, -0.00052037544, 0.025036464)
+bones/263/position = Vector3(-0.0010103128, -0.00059830793, -0.00075603416)
+bones/263/rotation = Quaternion(0.9990115, -0.021424707, -0.02142688, -0.032525275)
+bones/263/scale = Vector3(1.0000031, 1.0000004, 1.0000064)
+bones/264/position = Vector3(2.6779396e-11, 0.0010024896, 5.8274253e-11)
+bones/264/rotation = Quaternion(-0.00513851, 0.009492093, -0.009903158, 0.9998927)
+bones/264/scale = Vector3(1.0000001, 0.9999998, 0.99999994)
+bones/265/position = Vector3(-1.4398888e-10, 0.0009447093, -3.1655817e-11)
+bones/265/rotation = Quaternion(-0.0049583395, 0.0069838394, -0.007257804, 0.999937)
+bones/265/scale = Vector3(0.9999998, 0.9999999, 0.9999998)
+bones/266/position = Vector3(2.0737444e-10, 0.00089027407, 9.244748e-12)
+bones/266/rotation = Quaternion(-0.0048413756, 0.0038386423, -0.003969275, 0.999973)
+bones/266/scale = Vector3(1, 1.0000001, 1.0000002)
+bones/267/position = Vector3(-1.1424576e-10, 0.000838885, 1.9311004e-11)
+bones/267/rotation = Quaternion(0.99984455, -0.00070156314, -0.00070144463, 0.017602915)
+bones/267/scale = Vector3(1.0000001, 1.0000001, 1.0000006)
+bones/269/position = Vector3(-0.00073377095, -0.0008975526, 0.0008924033)
+bones/269/rotation = Quaternion(0.99959946, -0.019098487, -0.019098306, 0.008451781)
+bones/269/scale = Vector3(1.0000008, 1.0000001, 1.0000002)
+bones/270/position = Vector3(-1.5255862e-10, 0.00085036416, 7.102468e-11)
+bones/270/rotation = Quaternion(0.019791039, 0.009415966, -0.010007981, 0.9997097)
+bones/270/scale = Vector3(0.99999994, 0.9999997, 0.99999994)
+bones/271/position = Vector3(5.018649e-11, 0.00087079714, -2.981859e-11)
+bones/271/rotation = Quaternion(0.026944757, 0.005709281, -0.0063520987, 0.99960047)
+bones/271/scale = Vector3(0.9999999, 0.9999999, 1)
+bones/272/position = Vector3(1.1310456e-10, 0.0008761199, 1.6737084e-11)
+bones/272/rotation = Quaternion(0.035239883, 0.002645328, -0.0031018308, 0.9993706)
+bones/272/scale = Vector3(0.99999994, 1, 1)
+bones/273/position = Vector3(-1.02285146e-10, 0.00086833385, -1.1011065e-10)
+bones/273/rotation = Quaternion(0.99729663, -0.00046788785, -0.00046786873, 0.073478006)
+bones/273/scale = Vector3(1.0000001, 0.9999999, 1.0000074)
+bones/275/position = Vector3(-0.00038530774, -0.00090813526, 0.0010750026)
+bones/275/rotation = Quaternion(0.99985933, -0.009913064, -0.009913049, 0.009209082)
+bones/275/scale = Vector3(1.0000001, 1.0000001, 1.0000001)
+bones/276/position = Vector3(5.357025e-11, 0.0008617444, 1.7632773e-10)
+bones/276/rotation = Quaternion(0.022872852, 0.0048318137, -0.0051930114, 0.9997132)
+bones/276/scale = Vector3(1.0000001, 0.99999994, 1)
+bones/277/position = Vector3(-5.7930244e-11, 0.0008749791, -4.0949838e-10)
+bones/277/rotation = Quaternion(0.0316646, 0.0029429663, -0.0033391947, 0.99948865)
+bones/277/scale = Vector3(0.9999999, 1, 1)
+bones/278/position = Vector3(-2.1047586e-11, 0.00087393814, 2.2648013e-10)
+bones/278/rotation = Quaternion(0.041975923, 0.0013609506, -0.0016447414, 0.9991163)
+bones/278/scale = Vector3(0.9999999, 1, 1)
+bones/279/position = Vector3(-1.6138146e-12, 0.0008617305, 2.978196e-11)
+bones/279/rotation = Quaternion(0.99618936, -0.00024498146, -0.00024499517, 0.08721622)
+bones/279/scale = Vector3(1.0000001, 1, 0.99998814)
+bones/281/position = Vector3(2.3379141e-07, 0.006709923, 0.00017735515)
+bones/281/rotation = Quaternion(1, 0, 7.549791e-08, -0.0001539709)
+bones/283/position = Vector3(0.001082532, -1.04904174e-07, -0.0006804636)
+bones/283/rotation = Quaternion(-7.699949e-05, 2.1065703e-12, -1.6219336e-16, 1)
+bones/284/position = Vector3(-4.992751e-15, 0.001184844, 3.6070053e-12)
+bones/284/rotation = Quaternion(0.85747576, -0.35920206, -0.35920203, -0.081750475)
+bones/284/scale = Vector3(1.0000004, 1.0000002, 1.0000001)
+bones/285/position = Vector3(1.4809738e-10, 0.007895653, -2.881745e-10)
+bones/285/rotation = Quaternion(0.8574758, -0.35920203, -0.3592019, 0.08175052)
+bones/287/position = Vector3(-0.00095239066, 0.0011358446, -0.002248071)
+bones/287/rotation = Quaternion(0.5012689, -0.124833114, -0.31308383, 0.7969471)
+bones/287/scale = Vector3(0.99999994, 0.99999994, 1)
+bones/288/position = Vector3(7.988484e-10, 0.011101425, 7.088478e-10)
+bones/288/rotation = Quaternion(0.71000385, -0.18765487, -0.1876548, 0.6522774)
+bones/288/scale = Vector3(0.99999976, 0.9999999, 0.99999994)
+bones/290/position = Vector3(-0.0011053672, -1.0609627e-07, -0.00068667094)
+bones/290/rotation = Quaternion(-7.6992226e-05, 2.1065706e-12, -1.621977e-16, 1)
+bones/291/position = Vector3(-5.0053277e-15, 0.0011878585, -1.3574202e-11)
+bones/291/rotation = Quaternion(-0.7082925, 0.014686695, 0.014686698, 0.70561343)
+bones/292/position = Vector3(-0.00012671953, -0.0024258145, -0.0012398672)
+bones/292/rotation = Quaternion(-0.69304717, 0.014343625, 0.028599631, 0.7201819)
+bones/293/position = Vector3(-3.7456017e-11, 0.00090463343, -1.1061183e-10)
+bones/293/rotation = Quaternion(0.9989135, -0.030776523, -0.030775158, 0.016659228)
+bones/295/position = Vector3(3.6387685e-11, 0.0015678158, -1.3789353e-11)
+bones/295/rotation = Quaternion(0.7082925, -0.01468669, -0.014686696, 0.70561343)
+
+[node name="Star Platinum (part 3)_mesh" parent="Star Platinum (part 3)/Star Platinum (part 3)_arm/Skeleton3D" index="0"]
+surface_material_override/0 = SubResource("StandardMaterial3D_dtja7")
+surface_material_override/1 = SubResource("StandardMaterial3D_p07bf")
+surface_material_override/2 = SubResource("StandardMaterial3D_gkflk")
+surface_material_override/3 = SubResource("StandardMaterial3D_fh8h0")
+surface_material_override/4 = SubResource("StandardMaterial3D_sipwn")
+surface_material_override/5 = SubResource("StandardMaterial3D_r5tcp")
+surface_material_override/6 = SubResource("StandardMaterial3D_lm134")
+
+[node name="rigidbodies" parent="Star Platinum (part 3)" index="2"]
+visible = false
+
+[node name="000_上半身2" parent="Star Platinum (part 3)/rigidbodies" index="0"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_gq5ho")
+
+[node name="001_上半身" parent="Star Platinum (part 3)/rigidbodies" index="1"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="002_M-上半身" parent="Star Platinum (part 3)/rigidbodies" index="2"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="003_頭" parent="Star Platinum (part 3)/rigidbodies" index="3"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="004_下半身" parent="Star Platinum (part 3)/rigidbodies" index="4"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="005_首" parent="Star Platinum (part 3)/rigidbodies" index="5"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="006_左腕" parent="Star Platinum (part 3)/rigidbodies" index="6"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="007_左ひじ" parent="Star Platinum (part 3)/rigidbodies" index="7"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="008_左手首" parent="Star Platinum (part 3)/rigidbodies" index="8"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="009_右腕" parent="Star Platinum (part 3)/rigidbodies" index="9"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00A_右ひじ" parent="Star Platinum (part 3)/rigidbodies" index="10"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00B_右手首" parent="Star Platinum (part 3)/rigidbodies" index="11"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00C_左肩" parent="Star Platinum (part 3)/rigidbodies" index="12"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00D_右肩" parent="Star Platinum (part 3)/rigidbodies" index="13"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00E_左足" parent="Star Platinum (part 3)/rigidbodies" index="14"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00F_右足" parent="Star Platinum (part 3)/rigidbodies" index="15"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00G_左ひざ" parent="Star Platinum (part 3)/rigidbodies" index="16"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00H_右ひざ" parent="Star Platinum (part 3)/rigidbodies" index="17"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00I_左足首" parent="Star Platinum (part 3)/rigidbodies" index="18"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00J_右足首" parent="Star Platinum (part 3)/rigidbodies" index="19"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00K_スカート_0_0" parent="Star Platinum (part 3)/rigidbodies" index="20"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00L_スカート_0_1" parent="Star Platinum (part 3)/rigidbodies" index="21"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00M_スカート_0_2" parent="Star Platinum (part 3)/rigidbodies" index="22"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00N_スカート_0_7" parent="Star Platinum (part 3)/rigidbodies" index="23"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00O_スカート_0_8" parent="Star Platinum (part 3)/rigidbodies" index="24"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00P_スカート_0_9" parent="Star Platinum (part 3)/rigidbodies" index="25"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00Q_スカート_0_10" parent="Star Platinum (part 3)/rigidbodies" index="26"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00R_スカート_0_11" parent="Star Platinum (part 3)/rigidbodies" index="27"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00S_スカート_0_12" parent="Star Platinum (part 3)/rigidbodies" index="28"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00T_スカート_0_13" parent="Star Platinum (part 3)/rigidbodies" index="29"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00U_スカート_0_18" parent="Star Platinum (part 3)/rigidbodies" index="30"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00V_スカート_0_19" parent="Star Platinum (part 3)/rigidbodies" index="31"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00W_スカート_1_0" parent="Star Platinum (part 3)/rigidbodies" index="32"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00X_スカート_1_1" parent="Star Platinum (part 3)/rigidbodies" index="33"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00Y_スカート_1_2" parent="Star Platinum (part 3)/rigidbodies" index="34"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00Z_スカート_1_7" parent="Star Platinum (part 3)/rigidbodies" index="35"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="010_スカート_1_8" parent="Star Platinum (part 3)/rigidbodies" index="36"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="011_スカート_1_9" parent="Star Platinum (part 3)/rigidbodies" index="37"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="012_スカート_1_10" parent="Star Platinum (part 3)/rigidbodies" index="38"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="013_スカート_1_11" parent="Star Platinum (part 3)/rigidbodies" index="39"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="014_スカート_1_12" parent="Star Platinum (part 3)/rigidbodies" index="40"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="015_スカート_1_13" parent="Star Platinum (part 3)/rigidbodies" index="41"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="016_スカート_1_18" parent="Star Platinum (part 3)/rigidbodies" index="42"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="017_スカート_1_19" parent="Star Platinum (part 3)/rigidbodies" index="43"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="018_スカート_2_0" parent="Star Platinum (part 3)/rigidbodies" index="44"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="019_スカート_2_1" parent="Star Platinum (part 3)/rigidbodies" index="45"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01A_スカート_2_2" parent="Star Platinum (part 3)/rigidbodies" index="46"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01B_スカート_2_7" parent="Star Platinum (part 3)/rigidbodies" index="47"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01C_スカート_2_8" parent="Star Platinum (part 3)/rigidbodies" index="48"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01D_スカート_2_9" parent="Star Platinum (part 3)/rigidbodies" index="49"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01E_スカート_2_10" parent="Star Platinum (part 3)/rigidbodies" index="50"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01F_スカート_2_11" parent="Star Platinum (part 3)/rigidbodies" index="51"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01G_スカート_2_12" parent="Star Platinum (part 3)/rigidbodies" index="52"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01H_スカート_2_13" parent="Star Platinum (part 3)/rigidbodies" index="53"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01I_スカート_2_18" parent="Star Platinum (part 3)/rigidbodies" index="54"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01J_スカート_2_19" parent="Star Platinum (part 3)/rigidbodies" index="55"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01K_スカート_3_0" parent="Star Platinum (part 3)/rigidbodies" index="56"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01L_スカート_3_1" parent="Star Platinum (part 3)/rigidbodies" index="57"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01M_スカート_3_2" parent="Star Platinum (part 3)/rigidbodies" index="58"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01N_スカート_3_7" parent="Star Platinum (part 3)/rigidbodies" index="59"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01O_スカート_3_8" parent="Star Platinum (part 3)/rigidbodies" index="60"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01P_スカート_3_9" parent="Star Platinum (part 3)/rigidbodies" index="61"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01Q_スカート_3_10" parent="Star Platinum (part 3)/rigidbodies" index="62"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01R_スカート_3_11" parent="Star Platinum (part 3)/rigidbodies" index="63"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01S_スカート_3_12" parent="Star Platinum (part 3)/rigidbodies" index="64"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01T_スカート_3_13" parent="Star Platinum (part 3)/rigidbodies" index="65"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01U_スカート_3_18" parent="Star Platinum (part 3)/rigidbodies" index="66"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01V_スカート_3_19" parent="Star Platinum (part 3)/rigidbodies" index="67"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01W_hair00" parent="Star Platinum (part 3)/rigidbodies" index="68"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01X_hair01" parent="Star Platinum (part 3)/rigidbodies" index="69"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")

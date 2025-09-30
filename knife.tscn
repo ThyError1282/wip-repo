@@ -1,0 +1,28 @@
+[gd_scene load_steps=6 format=3 uid="uid://b2bqpqpgkhrwt"]
+
+[ext_resource type="PackedScene" uid="uid://64sk728u0yp4" path="res://scenes/knife.fbx" id="1_mawn3"]
+[ext_resource type="Texture2D" uid="uid://cd7asdg5hchbn" path="res://scenes/knife.png" id="2_8wt88"]
+[ext_resource type="Script" uid="uid://bmxe1xx01mk57" path="res://knife.gd" id="2_s4gn3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s4gn3"]
+albedo_texture = ExtResource("2_8wt88")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_s4gn3"]
+size = Vector3(0.00122656, 0.00294141, 0.001)
+
+[node name="knife" instance=ExtResource("1_mawn3")]
+script = ExtResource("2_s4gn3")
+
+[node name="Knife" parent="." index="0"]
+transform = Transform3D(-100, -8.74228e-06, 3.82137e-13, 0, -4.37114e-06, -100, 8.74228e-06, -100, 4.37114e-06, 0, 0, 0)
+
+[node name="Knife_mesh" parent="Knife/Knife_arm/Skeleton3D" index="0"]
+surface_material_override/0 = SubResource("StandardMaterial3D_s4gn3")
+
+[node name="Area3D" type="Area3D" parent="Knife" index="1"]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Knife/Area3D" index="0"]
+transform = Transform3D(0.25, 0, -3.62107e-20, 0, 1, 0, 3.62107e-20, 0, 0.25, 6.96822e-05, -0.000432843, 0.000126909)
+shape = SubResource("BoxShape3D_s4gn3")
+
+[connection signal="body_entered" from="Knife/Area3D" to="." method="_on_area_3d_body_entered"]

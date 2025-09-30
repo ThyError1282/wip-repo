@@ -1,0 +1,15 @@
+How to use:
+There should be two pmx files:
+Joestar Mansion
+Joestar Mansion with sub tex 
+
+Joestar mansion with sub tex has sub textures that give it the shading seen in the game whilst the other one doesn't.
+
+If you use the one with sub textures, remember to click and register the off button in the self shadow manipulation tab on the camera. Otherwise the textures will be odd. 
+
+The other one without sub textures is just the stage without any fancy shading like seen in game. 
+
+Hope this helps! Please contact my Deviant ARt if you are stuck! :)
+
+Deviant Art:
+https://www.deviantart.com/nilli10

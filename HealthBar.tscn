@@ -1,0 +1,350 @@
+[gd_scene load_steps=23 format=3 uid="uid://bj52s2qbjg4k6"]
+
+[ext_resource type="Script" uid="uid://dkca3deoa0w6k" path="res://UI_manager.gd" id="1_ypcvb"]
+[ext_resource type="Texture2D" uid="uid://cl0qf28wg75p0" path="res://UI/EOH UI/Battle/Stand/ntxr003.png" id="2_sdypv"]
+[ext_resource type="Texture2D" uid="uid://d2c5iq15fhbwk" path="res://UI/EOH UI/Battle/Character Icon/Jotaro 3.png" id="3_2f7ld"]
+[ext_resource type="Texture2D" uid="uid://btv11c5n0pqw0" path="res://UI/EOH UI/Name/Eng Full Name/Jotaro 3.png" id="3_nitio"]
+[ext_resource type="Texture2D" uid="uid://cvhtkfrb4sl" path="res://UI/EOH UI/Name/Eng Full Name/DIO.png" id="4_b1g1j"]
+[ext_resource type="Texture2D" uid="uid://d2cjnd6s2gpus" path="res://UI/EOH UI/Battle/Stand/ntxr010.png" id="4_pkca8"]
+[ext_resource type="Texture2D" uid="uid://dtt10q6e1ijk5" path="res://UI/EOH UI/Battle/Stand/ntxr006.png" id="5_2t46v"]
+[ext_resource type="Texture2D" uid="uid://csk6gx336ui1v" path="res://UI/EOH UI/Buttons/ntxr000.png" id="5_nitio"]
+[ext_resource type="Texture2D" uid="uid://c85b507l8t6e8" path="res://UI/EOH UI/Battle/Character Icon/Dio 3.png" id="7_j05d0"]
+[ext_resource type="Texture2D" uid="uid://bk33gnndqd36j" path="res://UI/EOH UI/Battle/Command List/ntxr009.png" id="10_dpjv1"]
+[ext_resource type="Texture2D" uid="uid://bhatsp7wtprqh" path="res://UI/EOH UI/Battle/English/ntxr000.png" id="11_obhgp"]
+[ext_resource type="Texture2D" uid="uid://cuiu8fo5gof25" path="res://UI/EOH UI/Battle/English/ntxr003.png" id="12_ea4ja"]
+[ext_resource type="Texture2D" uid="uid://bwr0feu00c1no" path="res://UI/EOH UI/Battle/English/ntxr001.png" id="13_fw6u5"]
+[ext_resource type="Texture2D" uid="uid://dl3ginfmctlc0" path="res://UI/EOH UI/Battle/English/ntxr002.png" id="14_lxli2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b1g1j"]
+atlas = ExtResource("5_nitio")
+region = Rect2(0, 113, 102, 51)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p8tno"]
+atlas = ExtResource("5_nitio")
+region = Rect2(182, 0, 94, 94)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xod8b"]
+atlas = ExtResource("5_nitio")
+region = Rect2(273, 0, 94, 94)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gb7b7"]
+atlas = ExtResource("5_nitio")
+region = Rect2(0, 0, 93, 93)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tmkq7"]
+atlas = ExtResource("5_nitio")
+region = Rect2(90, 0, 94, 94)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qnfnt"]
+atlas = ExtResource("5_nitio")
+region = Rect2(205, 104, 90, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sdypv"]
+atlas = ExtResource("5_nitio")
+region = Rect2(305, 104, 90, 72)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2f7ld"]
+atlas = ExtResource("5_nitio")
+region = Rect2(100, 113, 102, 51)
+
+[node name="CanvasLayer" type="CanvasLayer"]
+script = ExtResource("1_ypcvb")
+
+[node name="HUD" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HealthBars" type="Control" parent="HUD"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_top = -297.0
+offset_right = 500.0
+grow_vertical = 0
+
+[node name="CircleProgress" type="TextureRect" parent="HUD/HealthBars"]
+layout_mode = 0
+offset_left = -24.0
+offset_top = 119.0
+offset_right = 296.0
+offset_bottom = 359.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_sdypv")
+
+[node name="Player1" type="Control" parent="HUD/HealthBars"]
+anchors_preset = 0
+offset_right = 500.0
+offset_bottom = 127.0
+
+[node name="Portrait" type="TextureRect" parent="HUD/HealthBars/Player1"]
+layout_mode = 0
+offset_right = 180.0
+offset_bottom = 180.0
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_2f7ld")
+
+[node name="HealthBar" type="TextureProgressBar" parent="HUD/HealthBars/Player1"]
+layout_mode = 0
+offset_left = 133.0
+offset_top = 64.0
+offset_right = 433.0
+offset_bottom = 128.0
+fill_mode = 1
+texture_progress = ExtResource("4_pkca8")
+
+[node name="TextureRect" type="TextureRect" parent="HUD/HealthBars/Player1/HealthBar"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("5_2t46v")
+
+[node name="Name" type="TextureRect" parent="HUD/HealthBars/Player1"]
+layout_mode = 0
+offset_left = 70.0
+offset_right = 838.0
+offset_bottom = 192.0
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_nitio")
+
+[node name="Player2" type="Control" parent="HUD/HealthBars"]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_top = -20.0
+offset_right = 500.0
+offset_bottom = 143.0
+grow_vertical = 2
+
+[node name="Portrait" type="TextureRect" parent="HUD/HealthBars/Player2"]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 100.0
+texture = ExtResource("7_j05d0")
+
+[node name="HealthBar" type="TextureProgressBar" parent="HUD/HealthBars/Player2"]
+layout_mode = 0
+offset_left = 133.0
+offset_top = 64.0
+offset_right = 433.0
+offset_bottom = 94.0
+
+[node name="TextureRect" type="TextureRect" parent="HUD/HealthBars/Player2/HealthBar"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("5_2t46v")
+
+[node name="Name" type="TextureRect" parent="HUD/HealthBars/Player2"]
+layout_mode = 0
+offset_left = 69.99999
+offset_right = 838.0
+offset_bottom = 192.0
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("4_b1g1j")
+
+[node name="ComboCounter" type="Label" parent="HUD"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.29166666
+anchor_top = 0.33796296
+anchor_right = 0.4826389
+anchor_bottom = 0.529321
+offset_bottom = -3.0517578e-05
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="InputIcons" type="Control" parent="HUD"]
+anchors_preset = 0
+offset_left = 54.0
+offset_top = 38.0
+offset_right = 155.42856
+offset_bottom = 490.85712
+scale = Vector2(0.5, 0.5)
+
+[node name="l1" type="TextureRect" parent="HUD/InputIcons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.005634
+anchor_bottom = 0.13605182
+texture = SubResource("AtlasTexture_b1g1j")
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HUD/InputIcons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.2514085
+anchor_top = 0.16564992
+anchor_right = 0.75422543
+anchor_bottom = 0.84356797
+offset_right = 51.0
+offset_bottom = 307.0
+scale = Vector2(0.5, 0.5)
+theme_override_constants/separation = 19
+metadata/_edit_use_anchors_ = true
+
+[node name="tri" type="TextureRect" parent="HUD/InputIcons/VBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_p8tno")
+
+[node name="squ" type="TextureRect" parent="HUD/InputIcons/VBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_xod8b")
+
+[node name="cir" type="TextureRect" parent="HUD/InputIcons/VBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_gb7b7")
+
+[node name="x" type="TextureRect" parent="HUD/InputIcons/VBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_tmkq7")
+
+[node name="l2" type="TextureRect" parent="HUD/InputIcons/VBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_qnfnt")
+
+[node name="r2" type="TextureRect" parent="HUD/InputIcons/VBoxContainer"]
+layout_mode = 2
+texture = SubResource("AtlasTexture_sdypv")
+
+[node name="r1" type="TextureRect" parent="HUD/InputIcons"]
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.86394817
+anchor_right = 1.005634
+anchor_bottom = 1.0
+grow_vertical = 0
+texture = SubResource("AtlasTexture_2f7ld")
+metadata/_edit_use_anchors_ = true
+
+[node name="Dual Heat Attack" type="Control" parent="HUD"]
+anchors_preset = 0
+offset_left = 61.0
+offset_top = 274.0
+offset_right = 272.0
+offset_bottom = 314.0
+
+[node name="left1" type="TextureRect" parent="HUD/Dual Heat Attack"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="+" type="TextureRect" parent="HUD/Dual Heat Attack"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("10_dpjv1")
+
+[node name="right1" type="TextureRect" parent="HUD/Dual Heat Attack"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="DHA" type="TextureRect" parent="HUD/Dual Heat Attack"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -20.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="HUD/Dual Heat Attack"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Dual Combo" type="Control" parent="HUD"]
+anchors_preset = 0
+offset_left = 61.0
+offset_top = 316.0
+offset_right = 272.0
+offset_bottom = 356.0
+
+[node name="button" type="TextureRect" parent="HUD/Dual Combo"]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="DC" type="TextureRect" parent="HUD/Dual Combo"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -40.0
+offset_top = -20.0
+offset_bottom = 20.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[node name="Background" type="TextureRect" parent="HUD/Dual Combo"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Effects" type="Control" parent="HUD"]
+anchors_preset = 0
+offset_left = 215.0
+offset_top = 75.0
+offset_right = 515.0
+offset_bottom = 252.0
+
+[node name="backshot" type="Sprite2D" parent="HUD/Effects"]
+position = Vector2(153, 91)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("11_obhgp")
+vframes = 2
+
+[node name="damageprocess" type="Sprite2D" parent="HUD/Effects"]
+position = Vector2(153, 91)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("12_ea4ja")
+vframes = 5
+
+[node name="combobreak1" type="TextureRect" parent="HUD/Effects"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -131.0
+offset_top = -87.5
+offset_right = 397.0
+offset_bottom = 264.5
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("13_fw6u5")
+
+[node name="combobreak2" type="TextureRect" parent="HUD/Effects"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 19.0
+offset_top = 1.0
+offset_right = 247.0
+offset_bottom = 176.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("14_lxli2")

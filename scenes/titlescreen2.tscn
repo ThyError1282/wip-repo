@@ -1,0 +1,58 @@
+[gd_scene load_steps=8 format=3 uid="uid://j7j747ij6jlv"]
+
+[ext_resource type="Script" uid="uid://cdxxx1wvwk3mx" path="res://Scenes/load game.gd" id="1_cc261"]
+[ext_resource type="Texture2D" uid="uid://spfb4unhugho" path="res://TitleScreen.png" id="1_cu743"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cc261"]
+atlas = ExtResource("1_cu743")
+region = Rect2(0, 0, 1277, 718)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1x3fj"]
+atlas = ExtResource("1_cu743")
+region = Rect2(1290, 2, 1353, 1242)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_meu7q"]
+atlas = ExtResource("1_cu743")
+region = Rect2(1, 723, 936.017, 499)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cu743"]
+atlas = ExtResource("1_cu743")
+region = Rect2(4.44273, 1309.29, 793.506, 117.254)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iwioa"]
+atlas = ExtResource("1_cu743")
+region = Rect2(0, 1223.33, 480.598, 83.1317)
+
+[node name="Control" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cc261")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(577, 325)
+scale = Vector2(0.905, 0.905)
+texture = SubResource("AtlasTexture_cc261")
+
+[node name="Char" type="Sprite2D" parent="."]
+position = Vector2(573, 425)
+scale = Vector2(0.9, 0.9)
+texture = SubResource("AtlasTexture_1x3fj")
+
+[node name="Logo" type="Sprite2D" parent="."]
+position = Vector2(583, 324)
+scale = Vector2(0.8, 0.8)
+texture = SubResource("AtlasTexture_meu7q")
+
+[node name="Credits" type="Sprite2D" parent="."]
+position = Vector2(215, 610)
+scale = Vector2(0.5, 0.5)
+texture = SubResource("AtlasTexture_cu743")
+
+[node name="TitleScreen" type="Sprite2D" parent="."]
+position = Vector2(570, 524)
+texture = SubResource("AtlasTexture_iwioa")
+vframes = 2

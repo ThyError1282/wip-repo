@@ -1,0 +1,18 @@
+[gd_scene load_steps=5 format=3 uid="uid://d4lkw0hqri427"]
+
+[ext_resource type="PackedScene" uid="uid://c1he87anlmeti" path="res://Dio Brando/knife.fbx" id="1_mawn3"]
+[ext_resource type="Texture2D" uid="uid://kbctkp4ujq2h" path="res://Dio Brando/knife.png" id="2_8wt88"]
+[ext_resource type="Script" uid="uid://bmxe1xx01mk57" path="res://knife.gd" id="2_s4gn3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_s4gn3"]
+albedo_texture = ExtResource("2_8wt88")
+
+[node name="knife" instance=ExtResource("1_mawn3")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0, 0)
+script = ExtResource("2_s4gn3")
+
+[node name="Knife" parent="." index="0"]
+transform = Transform3D(-100.000015, 8.742278e-06, 0, 3.8213714e-13, 4.371139e-06, -100, -8.742279e-06, -100, -4.371139e-06, 0, 0, 0)
+
+[node name="Knife_mesh" parent="Knife/Knife_arm/Skeleton3D" index="0"]
+surface_material_override/0 = SubResource("StandardMaterial3D_s4gn3")

@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://dejjuwo7v6qkm"]
+
+[ext_resource type="PackedScene" uid="uid://432xytcrts5d" path="res://scenes/kujo_jotaro_run.fbx" id="1_wo02j"]
+
+[node name="kujo_jotaro_run" instance=ExtResource("1_wo02j")]

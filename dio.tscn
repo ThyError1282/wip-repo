@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://c4warat7m8d6t"]
+
+[ext_resource type="PackedScene" uid="uid://646kh2oggyjc" path="res://scenes/dio.fbx" id="1_ieunf"]
+[ext_resource type="Texture2D" uid="uid://dau43j4ybuy1o" path="res://scenes/TexDio.png" id="2_yc3u1"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g1s1m"]
+albedo_texture = ExtResource("2_yc3u1")
+
+[node name="dio" instance=ExtResource("1_ieunf")]
+
+[node name="dio" parent="rig/Skeleton3D" index="0"]
+surface_material_override/0 = SubResource("StandardMaterial3D_g1s1m")
+surface_material_override/1 = SubResource("StandardMaterial3D_g1s1m")
+surface_material_override/2 = SubResource("StandardMaterial3D_g1s1m")
+surface_material_override/3 = SubResource("StandardMaterial3D_g1s1m")
+surface_material_override/4 = SubResource("StandardMaterial3D_g1s1m")
+surface_material_override/5 = SubResource("StandardMaterial3D_g1s1m")
+surface_material_override/6 = SubResource("StandardMaterial3D_g1s1m")
+surface_material_override/7 = SubResource("StandardMaterial3D_g1s1m")
+surface_material_override/8 = SubResource("StandardMaterial3D_g1s1m")
+surface_material_override/9 = SubResource("StandardMaterial3D_g1s1m")
+surface_material_override/10 = SubResource("StandardMaterial3D_g1s1m")

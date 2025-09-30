@@ -1,0 +1,30 @@
+[gd_scene load_steps=7 format=3 uid="uid://dlhff8bidivri"]
+
+[ext_resource type="PackedScene" uid="uid://qv7x5bsxkq6b" path="res://star_platinum.tscn" id="2_hneo8"]
+[ext_resource type="PackedScene" uid="uid://b8d65j3kfuk7y" path="res://airport.tscn" id="2_q41w0"]
+[ext_resource type="PackedScene" uid="uid://ravocahaw4qs" path="res://kujo_jotaro.tscn" id="3_ji5rl"]
+[ext_resource type="Script" uid="uid://dprx5wwnpnvqv" path="res://move_script.gd" id="4_hneo8"]
+
+[sub_resource type="Animation" id="Animation_q41w0"]
+resource_name = "idle_anim"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_hneo8"]
+_data = {
+&"idle_anim": SubResource("Animation_q41w0")
+}
+
+[node name="Node3D" type="Node3D"]
+
+[node name="Airport" parent="." instance=ExtResource("2_q41w0")]
+
+[node name="star_platinum" parent="." instance=ExtResource("2_hneo8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.17651355, 0.30411673, 0.13252664)
+
+[node name="kujo_jotaro" parent="." instance=ExtResource("3_ji5rl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.9806982)
+script = ExtResource("4_hneo8")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_hneo8")
+}

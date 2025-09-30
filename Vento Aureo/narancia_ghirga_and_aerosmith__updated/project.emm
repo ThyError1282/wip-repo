@@ -1,0 +1,29 @@
+[Info]
+Version = 3
+
+[Object]
+Pmd1 = F:\Kepek\Jojo's Bizarre Adventure Eyes of Heaven\xfbin fixer\Narancia Ghirga\Narancia Ghirga(anime, manga).pmx
+Pmd2 = F:\Kepek\Jojo's Bizarre Adventure Eyes of Heaven\xfbin fixer\Aerosmith\Aerosmith(anime).pmx
+
+[Effect]
+Default = none
+Pmd1 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1.fx
+Pmd1.show = true
+Pmd1[3] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_EyeOn.fx
+Pmd1[6] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd1[7] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd1[9] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd1[10] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd1[11] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd1[12] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd1[13] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd1[14] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd1[15] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd1[16] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd1[17] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd1[18] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd2 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1.fx
+Pmd2.show = true
+Pmd2[2] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd2[4] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+

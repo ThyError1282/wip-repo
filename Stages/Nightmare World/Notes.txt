@@ -1,0 +1,7 @@
+I have included 3 versions that I've converted. The file titled Nightare World.pmx is the normal one with movable bones for all the rides.
+
+The file titled PMX 2.1 Vers.pmx is one where I added the physics of the ferris wheel so when it rotates the cabs move as they should. However after testing this version of the model, it refused to load in MMD beacuse of the version of the pmx editor it had to be associated with in order to have the physics function. I've included it just in case you want to try using it/get it working. 
+
+I am using the most up to date MMD software (9.32) and pmx editor (0.2)
+
+The third version is one without movable bones for the rides just like any of my other stages.

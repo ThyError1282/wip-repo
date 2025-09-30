@@ -1,0 +1,27 @@
+[Info]
+Version = 3
+
+[Object]
+Acs1 = F:\Letoltesek\配布用「柵（フェンス）セット」\金属製柵03.x
+Pmd2 = F:\Letoltesek\box_by_jaksonbasu83-db9qxe6\Box\Box.pmx
+Pmd3 = F:\Kepek\Jojo's Bizarre Adventure Eyes of Heaven\xfbin fixer\Vinegar Doppio\Frog.pmx
+Pmd4 = F:\Kepek\Jojo's Bizarre Adventure Eyes of Heaven\xfbin fixer\Diavolo\Diavolo.pmx
+Pmd5 = F:\Kepek\Jojo's Bizarre Adventure Eyes of Heaven\xfbin fixer\Vinegar Doppio\Vinegar Doppio(game).pmx
+
+[Effect]
+Default = none
+Acs1 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1.fx
+Acs1.show = true
+Pmd2 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1.fx
+Pmd2.show = true
+Pmd3 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1.fx
+Pmd3.show = true
+Pmd4 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1.fx
+Pmd4.show = true
+Pmd4[2] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_EyeOn.fx
+Pmd4[5] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd5 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1.fx
+Pmd5.show = true
+Pmd5[1] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_EyeOn.fx
+Pmd5[3] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+

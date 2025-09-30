@@ -1,0 +1,13 @@
+[Info]
+Version = 3
+
+[Object]
+Pmd1 = F:\Kepek\Jojo's Bizarre Adventure Eyes of Heaven\xfbin fixer\Gyro Zeppeli\Gyro Zeppeli (manga).pmx
+
+[Effect]
+Default = none
+Pmd1 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1.fx
+Pmd1.show = true
+Pmd1[5] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd1[9] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22\T_ToonShader\T_ToonShader_S1_EyeOn.fx
+

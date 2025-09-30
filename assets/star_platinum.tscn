@@ -1,0 +1,326 @@
+[gd_scene load_steps=11 format=3 uid="uid://cgk1j1hpsdnx"]
+
+[ext_resource type="PackedScene" uid="uid://tuiodejx5f3v" path="res://scenes/star_platinum.fbx" id="1_4okfd"]
+[ext_resource type="Texture2D" uid="uid://dub8sbtwe5luc" path="res://scenes/Tex.png" id="2_dtja7"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p07bf"]
+albedo_texture = ExtResource("2_dtja7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gkflk"]
+albedo_texture = ExtResource("2_dtja7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fh8h0"]
+albedo_texture = ExtResource("2_dtja7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sipwn"]
+albedo_texture = ExtResource("2_dtja7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r5tcp"]
+albedo_texture = ExtResource("2_dtja7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lm134"]
+albedo_texture = ExtResource("2_dtja7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gq5ho"]
+albedo_texture = ExtResource("2_dtja7")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0h8k0"]
+albedo_texture = ExtResource("2_dtja7")
+
+[node name="star_platinum" instance=ExtResource("1_4okfd")]
+
+[node name="Skeleton3D" parent="Star Platinum (part 3)/Star Platinum (part 3)_arm" index="0"]
+bones/9/rotation = Quaternion(-0.036, 0, 0, 0.999)
+bones/36/rotation = Quaternion(-0.732, 0.011, 0, 0.681)
+
+[node name="Star Platinum (part 3)_mesh" parent="Star Platinum (part 3)/Star Platinum (part 3)_arm/Skeleton3D" index="0"]
+surface_material_override/0 = SubResource("StandardMaterial3D_p07bf")
+surface_material_override/1 = SubResource("StandardMaterial3D_gkflk")
+surface_material_override/2 = SubResource("StandardMaterial3D_fh8h0")
+surface_material_override/3 = SubResource("StandardMaterial3D_sipwn")
+surface_material_override/4 = SubResource("StandardMaterial3D_r5tcp")
+surface_material_override/5 = SubResource("StandardMaterial3D_lm134")
+surface_material_override/6 = SubResource("StandardMaterial3D_gq5ho")
+
+[node name="rigidbodies" parent="Star Platinum (part 3)" index="2"]
+visible = false
+
+[node name="000_上半身2" parent="Star Platinum (part 3)/rigidbodies" index="0"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="001_上半身" parent="Star Platinum (part 3)/rigidbodies" index="1"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="002_M-上半身" parent="Star Platinum (part 3)/rigidbodies" index="2"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="003_頭" parent="Star Platinum (part 3)/rigidbodies" index="3"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="004_下半身" parent="Star Platinum (part 3)/rigidbodies" index="4"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="005_首" parent="Star Platinum (part 3)/rigidbodies" index="5"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="006_左腕" parent="Star Platinum (part 3)/rigidbodies" index="6"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="007_左ひじ" parent="Star Platinum (part 3)/rigidbodies" index="7"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="008_左手首" parent="Star Platinum (part 3)/rigidbodies" index="8"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="009_右腕" parent="Star Platinum (part 3)/rigidbodies" index="9"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00A_右ひじ" parent="Star Platinum (part 3)/rigidbodies" index="10"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00B_右手首" parent="Star Platinum (part 3)/rigidbodies" index="11"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00C_左肩" parent="Star Platinum (part 3)/rigidbodies" index="12"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00D_右肩" parent="Star Platinum (part 3)/rigidbodies" index="13"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00E_左足" parent="Star Platinum (part 3)/rigidbodies" index="14"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00F_右足" parent="Star Platinum (part 3)/rigidbodies" index="15"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00G_左ひざ" parent="Star Platinum (part 3)/rigidbodies" index="16"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00H_右ひざ" parent="Star Platinum (part 3)/rigidbodies" index="17"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00I_左足首" parent="Star Platinum (part 3)/rigidbodies" index="18"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00J_右足首" parent="Star Platinum (part 3)/rigidbodies" index="19"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00K_スカート_0_0" parent="Star Platinum (part 3)/rigidbodies" index="20"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00L_スカート_0_1" parent="Star Platinum (part 3)/rigidbodies" index="21"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00M_スカート_0_2" parent="Star Platinum (part 3)/rigidbodies" index="22"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00N_スカート_0_7" parent="Star Platinum (part 3)/rigidbodies" index="23"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00O_スカート_0_8" parent="Star Platinum (part 3)/rigidbodies" index="24"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00P_スカート_0_9" parent="Star Platinum (part 3)/rigidbodies" index="25"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00Q_スカート_0_10" parent="Star Platinum (part 3)/rigidbodies" index="26"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00R_スカート_0_11" parent="Star Platinum (part 3)/rigidbodies" index="27"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00S_スカート_0_12" parent="Star Platinum (part 3)/rigidbodies" index="28"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00T_スカート_0_13" parent="Star Platinum (part 3)/rigidbodies" index="29"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00U_スカート_0_18" parent="Star Platinum (part 3)/rigidbodies" index="30"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00V_スカート_0_19" parent="Star Platinum (part 3)/rigidbodies" index="31"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00W_スカート_1_0" parent="Star Platinum (part 3)/rigidbodies" index="32"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00X_スカート_1_1" parent="Star Platinum (part 3)/rigidbodies" index="33"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00Y_スカート_1_2" parent="Star Platinum (part 3)/rigidbodies" index="34"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="00Z_スカート_1_7" parent="Star Platinum (part 3)/rigidbodies" index="35"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="010_スカート_1_8" parent="Star Platinum (part 3)/rigidbodies" index="36"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="011_スカート_1_9" parent="Star Platinum (part 3)/rigidbodies" index="37"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="012_スカート_1_10" parent="Star Platinum (part 3)/rigidbodies" index="38"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="013_スカート_1_11" parent="Star Platinum (part 3)/rigidbodies" index="39"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="014_スカート_1_12" parent="Star Platinum (part 3)/rigidbodies" index="40"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="015_スカート_1_13" parent="Star Platinum (part 3)/rigidbodies" index="41"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="016_スカート_1_18" parent="Star Platinum (part 3)/rigidbodies" index="42"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="017_スカート_1_19" parent="Star Platinum (part 3)/rigidbodies" index="43"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="018_スカート_2_0" parent="Star Platinum (part 3)/rigidbodies" index="44"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="019_スカート_2_1" parent="Star Platinum (part 3)/rigidbodies" index="45"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01A_スカート_2_2" parent="Star Platinum (part 3)/rigidbodies" index="46"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01B_スカート_2_7" parent="Star Platinum (part 3)/rigidbodies" index="47"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01C_スカート_2_8" parent="Star Platinum (part 3)/rigidbodies" index="48"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01D_スカート_2_9" parent="Star Platinum (part 3)/rigidbodies" index="49"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01E_スカート_2_10" parent="Star Platinum (part 3)/rigidbodies" index="50"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01F_スカート_2_11" parent="Star Platinum (part 3)/rigidbodies" index="51"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01G_スカート_2_12" parent="Star Platinum (part 3)/rigidbodies" index="52"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01H_スカート_2_13" parent="Star Platinum (part 3)/rigidbodies" index="53"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01I_スカート_2_18" parent="Star Platinum (part 3)/rigidbodies" index="54"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01J_スカート_2_19" parent="Star Platinum (part 3)/rigidbodies" index="55"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01K_スカート_3_0" parent="Star Platinum (part 3)/rigidbodies" index="56"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01L_スカート_3_1" parent="Star Platinum (part 3)/rigidbodies" index="57"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01M_スカート_3_2" parent="Star Platinum (part 3)/rigidbodies" index="58"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01N_スカート_3_7" parent="Star Platinum (part 3)/rigidbodies" index="59"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01O_スカート_3_8" parent="Star Platinum (part 3)/rigidbodies" index="60"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01P_スカート_3_9" parent="Star Platinum (part 3)/rigidbodies" index="61"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01Q_スカート_3_10" parent="Star Platinum (part 3)/rigidbodies" index="62"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01R_スカート_3_11" parent="Star Platinum (part 3)/rigidbodies" index="63"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01S_スカート_3_12" parent="Star Platinum (part 3)/rigidbodies" index="64"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01T_スカート_3_13" parent="Star Platinum (part 3)/rigidbodies" index="65"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01U_スカート_3_18" parent="Star Platinum (part 3)/rigidbodies" index="66"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01V_スカート_3_19" parent="Star Platinum (part 3)/rigidbodies" index="67"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01W_hair00" parent="Star Platinum (part 3)/rigidbodies" index="68"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")
+
+[node name="01X_hair01" parent="Star Platinum (part 3)/rigidbodies" index="69"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_0h8k0")

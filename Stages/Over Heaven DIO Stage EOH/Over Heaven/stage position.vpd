@@ -1,0 +1,10 @@
+Vocaloid Pose Data file
+
+Over Heaven.osm;		// 親ファイル名
+1;				// 総ポーズボーン数
+
+Bone0{全ての親
+  -54.252270,0.750000,-81.909790;				// trans x,y,z
+  0.000000,0.770738,0.000000,0.637151;		// Quaternion x,y,z,w
+}
+

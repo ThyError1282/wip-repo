@@ -1,0 +1,484 @@
+[gd_scene load_steps=13 format=3 uid="uid://b22aubw8i1l3c"]
+
+[ext_resource type="PackedScene" uid="uid://dldfhb8b62qln" path="res://scenes/kujo_jotaro.fbx" id="1_tlum0"]
+[ext_resource type="Texture2D" uid="uid://dub8sbtwe5luc" path="res://scenes/Tex.png" id="2_ludnc"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pnvvh"]
+albedo_texture = ExtResource("2_ludnc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ba77s"]
+albedo_texture = ExtResource("2_ludnc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8tx1o"]
+albedo_texture = ExtResource("2_ludnc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6ftdl"]
+albedo_texture = ExtResource("2_ludnc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_om7yt"]
+albedo_texture = ExtResource("2_ludnc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_sqdpe"]
+albedo_texture = ExtResource("2_ludnc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3whkb"]
+albedo_texture = ExtResource("2_ludnc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mnfdv"]
+albedo_texture = ExtResource("2_ludnc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xo8tf"]
+albedo_texture = ExtResource("2_ludnc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fou2e"]
+albedo_texture = ExtResource("2_ludnc")
+
+[node name="kujo_jotaro" instance=ExtResource("1_tlum0")]
+
+[node name="Kujo Jotaro (game)_mesh" parent="Kujo Jotaro (game)/Kujo Jotaro (game)_arm/Skeleton3D" index="0"]
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+surface_material_override/1 = SubResource("StandardMaterial3D_ba77s")
+surface_material_override/2 = SubResource("StandardMaterial3D_8tx1o")
+surface_material_override/3 = SubResource("StandardMaterial3D_6ftdl")
+surface_material_override/4 = SubResource("StandardMaterial3D_om7yt")
+surface_material_override/5 = SubResource("StandardMaterial3D_sqdpe")
+surface_material_override/6 = SubResource("StandardMaterial3D_3whkb")
+surface_material_override/7 = SubResource("StandardMaterial3D_mnfdv")
+surface_material_override/8 = SubResource("StandardMaterial3D_xo8tf")
+surface_material_override/9 = SubResource("StandardMaterial3D_fou2e")
+
+[node name="000_上半身2" parent="Kujo Jotaro (game)/rigidbodies" index="0"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="001_上半身" parent="Kujo Jotaro (game)/rigidbodies" index="1"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="002_M-上半身" parent="Kujo Jotaro (game)/rigidbodies" index="2"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="003_頭" parent="Kujo Jotaro (game)/rigidbodies" index="3"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="004_下半身" parent="Kujo Jotaro (game)/rigidbodies" index="4"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="005_首" parent="Kujo Jotaro (game)/rigidbodies" index="5"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="006_左腕" parent="Kujo Jotaro (game)/rigidbodies" index="6"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="007_左ひじ" parent="Kujo Jotaro (game)/rigidbodies" index="7"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="008_左手首" parent="Kujo Jotaro (game)/rigidbodies" index="8"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="009_右腕" parent="Kujo Jotaro (game)/rigidbodies" index="9"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00A_右ひじ" parent="Kujo Jotaro (game)/rigidbodies" index="10"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00B_右手首" parent="Kujo Jotaro (game)/rigidbodies" index="11"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00C_左肩" parent="Kujo Jotaro (game)/rigidbodies" index="12"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00D_右肩" parent="Kujo Jotaro (game)/rigidbodies" index="13"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00E_左足" parent="Kujo Jotaro (game)/rigidbodies" index="14"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00F_右足" parent="Kujo Jotaro (game)/rigidbodies" index="15"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00G_左ひざ" parent="Kujo Jotaro (game)/rigidbodies" index="16"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00H_右ひざ" parent="Kujo Jotaro (game)/rigidbodies" index="17"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00I_左足首" parent="Kujo Jotaro (game)/rigidbodies" index="18"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00J_右足首" parent="Kujo Jotaro (game)/rigidbodies" index="19"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00K_lance_1_1" parent="Kujo Jotaro (game)/rigidbodies" index="20"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00L_lance_2_1" parent="Kujo Jotaro (game)/rigidbodies" index="21"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00M_lance_3_1" parent="Kujo Jotaro (game)/rigidbodies" index="22"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00N_lance_4_1" parent="Kujo Jotaro (game)/rigidbodies" index="23"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00O_lance_5_1" parent="Kujo Jotaro (game)/rigidbodies" index="24"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00P_lance_6_1" parent="Kujo Jotaro (game)/rigidbodies" index="25"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00Q_lance_7_1" parent="Kujo Jotaro (game)/rigidbodies" index="26"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00R_lance_8_1" parent="Kujo Jotaro (game)/rigidbodies" index="27"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00S_lance_9_1" parent="Kujo Jotaro (game)/rigidbodies" index="28"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00T_lance_10_1" parent="Kujo Jotaro (game)/rigidbodies" index="29"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00U_スカート_0_2" parent="Kujo Jotaro (game)/rigidbodies" index="30"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00V_スカート_0_3" parent="Kujo Jotaro (game)/rigidbodies" index="31"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00W_スカート_0_4" parent="Kujo Jotaro (game)/rigidbodies" index="32"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00X_スカート_0_5" parent="Kujo Jotaro (game)/rigidbodies" index="33"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00Y_スカート_0_6" parent="Kujo Jotaro (game)/rigidbodies" index="34"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="00Z_スカート_0_7" parent="Kujo Jotaro (game)/rigidbodies" index="35"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="010_スカート_0_8" parent="Kujo Jotaro (game)/rigidbodies" index="36"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="011_スカート_0_9" parent="Kujo Jotaro (game)/rigidbodies" index="37"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="012_スカート_0_10" parent="Kujo Jotaro (game)/rigidbodies" index="38"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="013_スカート_0_11" parent="Kujo Jotaro (game)/rigidbodies" index="39"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="014_スカート_0_12" parent="Kujo Jotaro (game)/rigidbodies" index="40"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="015_スカート_0_13" parent="Kujo Jotaro (game)/rigidbodies" index="41"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="016_スカート_0_14" parent="Kujo Jotaro (game)/rigidbodies" index="42"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="017_スカート_0_15" parent="Kujo Jotaro (game)/rigidbodies" index="43"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="018_スカート_1_2" parent="Kujo Jotaro (game)/rigidbodies" index="44"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="019_スカート_1_3" parent="Kujo Jotaro (game)/rigidbodies" index="45"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01A_スカート_1_4" parent="Kujo Jotaro (game)/rigidbodies" index="46"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01B_スカート_1_5" parent="Kujo Jotaro (game)/rigidbodies" index="47"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01C_スカート_1_6" parent="Kujo Jotaro (game)/rigidbodies" index="48"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01D_スカート_1_7" parent="Kujo Jotaro (game)/rigidbodies" index="49"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01E_スカート_1_8" parent="Kujo Jotaro (game)/rigidbodies" index="50"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01F_スカート_1_9" parent="Kujo Jotaro (game)/rigidbodies" index="51"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01G_スカート_1_10" parent="Kujo Jotaro (game)/rigidbodies" index="52"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01H_スカート_1_11" parent="Kujo Jotaro (game)/rigidbodies" index="53"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01I_スカート_1_12" parent="Kujo Jotaro (game)/rigidbodies" index="54"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01J_スカート_1_13" parent="Kujo Jotaro (game)/rigidbodies" index="55"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01K_スカート_1_14" parent="Kujo Jotaro (game)/rigidbodies" index="56"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01L_スカート_1_15" parent="Kujo Jotaro (game)/rigidbodies" index="57"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01M_スカート_2_3" parent="Kujo Jotaro (game)/rigidbodies" index="58"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01N_スカート_2_4" parent="Kujo Jotaro (game)/rigidbodies" index="59"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01O_スカート_2_5" parent="Kujo Jotaro (game)/rigidbodies" index="60"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01P_スカート_2_6" parent="Kujo Jotaro (game)/rigidbodies" index="61"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01Q_スカート_2_7" parent="Kujo Jotaro (game)/rigidbodies" index="62"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01R_スカート_2_8" parent="Kujo Jotaro (game)/rigidbodies" index="63"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01S_スカート_2_9" parent="Kujo Jotaro (game)/rigidbodies" index="64"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01T_スカート_2_10" parent="Kujo Jotaro (game)/rigidbodies" index="65"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01U_スカート_2_11" parent="Kujo Jotaro (game)/rigidbodies" index="66"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01V_スカート_2_12" parent="Kujo Jotaro (game)/rigidbodies" index="67"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01W_スカート_2_13" parent="Kujo Jotaro (game)/rigidbodies" index="68"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01X_スカート_2_14" parent="Kujo Jotaro (game)/rigidbodies" index="69"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01Y_スカート_3_3" parent="Kujo Jotaro (game)/rigidbodies" index="70"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="01Z_スカート_3_4" parent="Kujo Jotaro (game)/rigidbodies" index="71"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="020_スカート_3_5" parent="Kujo Jotaro (game)/rigidbodies" index="72"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="021_スカート_3_6" parent="Kujo Jotaro (game)/rigidbodies" index="73"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="022_スカート_3_7" parent="Kujo Jotaro (game)/rigidbodies" index="74"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="023_スカート_3_8" parent="Kujo Jotaro (game)/rigidbodies" index="75"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="024_スカート_3_9" parent="Kujo Jotaro (game)/rigidbodies" index="76"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="025_スカート_3_10" parent="Kujo Jotaro (game)/rigidbodies" index="77"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="026_スカート_3_11" parent="Kujo Jotaro (game)/rigidbodies" index="78"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="027_スカート_3_12" parent="Kujo Jotaro (game)/rigidbodies" index="79"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="028_スカート_3_13" parent="Kujo Jotaro (game)/rigidbodies" index="80"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="029_スカート_3_14" parent="Kujo Jotaro (game)/rigidbodies" index="81"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02A_スカート_4_3" parent="Kujo Jotaro (game)/rigidbodies" index="82"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02B_スカート_4_4" parent="Kujo Jotaro (game)/rigidbodies" index="83"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02C_スカート_4_5" parent="Kujo Jotaro (game)/rigidbodies" index="84"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02D_スカート_4_6" parent="Kujo Jotaro (game)/rigidbodies" index="85"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02E_スカート_4_7" parent="Kujo Jotaro (game)/rigidbodies" index="86"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02F_スカート_4_8" parent="Kujo Jotaro (game)/rigidbodies" index="87"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02G_スカート_4_9" parent="Kujo Jotaro (game)/rigidbodies" index="88"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02H_スカート_4_10" parent="Kujo Jotaro (game)/rigidbodies" index="89"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02I_スカート_4_11" parent="Kujo Jotaro (game)/rigidbodies" index="90"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02J_スカート_4_12" parent="Kujo Jotaro (game)/rigidbodies" index="91"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02K_スカート_4_13" parent="Kujo Jotaro (game)/rigidbodies" index="92"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02L_スカート_4_14" parent="Kujo Jotaro (game)/rigidbodies" index="93"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02M_スカート_5_3" parent="Kujo Jotaro (game)/rigidbodies" index="94"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02N_スカート_5_4" parent="Kujo Jotaro (game)/rigidbodies" index="95"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02O_スカート_5_5" parent="Kujo Jotaro (game)/rigidbodies" index="96"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02P_スカート_5_6" parent="Kujo Jotaro (game)/rigidbodies" index="97"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02Q_スカート_5_7" parent="Kujo Jotaro (game)/rigidbodies" index="98"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02R_スカート_5_8" parent="Kujo Jotaro (game)/rigidbodies" index="99"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02S_スカート_5_9" parent="Kujo Jotaro (game)/rigidbodies" index="100"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02T_スカート_5_10" parent="Kujo Jotaro (game)/rigidbodies" index="101"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02U_スカート_5_11" parent="Kujo Jotaro (game)/rigidbodies" index="102"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02V_スカート_5_12" parent="Kujo Jotaro (game)/rigidbodies" index="103"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02W_スカート_5_13" parent="Kujo Jotaro (game)/rigidbodies" index="104"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02X_スカート_5_14" parent="Kujo Jotaro (game)/rigidbodies" index="105"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02Y_belt00" parent="Kujo Jotaro (game)/rigidbodies" index="106"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="02Z_belt11" parent="Kujo Jotaro (game)/rigidbodies" index="107"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")
+
+[node name="030_hair" parent="Kujo Jotaro (game)/rigidbodies" index="108"]
+visible = false
+surface_material_override/0 = SubResource("StandardMaterial3D_pnvvh")

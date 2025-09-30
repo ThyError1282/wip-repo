@@ -1,0 +1,132 @@
+[gd_scene load_steps=52 format=3 uid="uid://bl6n41b4poigm"]
+
+[ext_resource type="PackedScene" uid="uid://c75ghp6e5cn5j" path="res://scenes/Airport/Airport.fbx" id="1_o13ab"]
+[ext_resource type="Texture2D" uid="uid://cp732baj8gwlh" path="res://scenes/Airport/ntxr000.png" id="2_6e246"]
+[ext_resource type="Texture2D" uid="uid://jcwf8sk7w0oa" path="res://scenes/Airport/ntxr001.png" id="3_tujlw"]
+[ext_resource type="Texture2D" uid="uid://cauhxv060ykbk" path="res://scenes/Airport/ntxr002.png" id="4_c84jr"]
+[ext_resource type="Texture2D" uid="uid://dp2priaxoqbts" path="res://scenes/Airport/ntxr003.png" id="5_a4dj4"]
+[ext_resource type="Texture2D" uid="uid://qoa37qujqf4d" path="res://scenes/Airport/ntxr004.png" id="6_yo0xp"]
+[ext_resource type="Texture2D" uid="uid://clfo4iu5x5mvf" path="res://scenes/Airport/ntxr005.png" id="7_udjis"]
+[ext_resource type="Texture2D" uid="uid://c3e0gyim5ercm" path="res://scenes/Airport/ntxr006.png" id="8_qfdqj"]
+[ext_resource type="Texture2D" uid="uid://bsu2wx5umqk6c" path="res://scenes/Airport/ntxr007.png" id="9_8n47x"]
+[ext_resource type="Texture2D" uid="uid://2xxwjsedglpe" path="res://scenes/Airport/ntxr008.png" id="10_x83c6"]
+[ext_resource type="Texture2D" uid="uid://bohuhijgosh72" path="res://scenes/Airport/ntxr009.png" id="11_2htq1"]
+[ext_resource type="Texture2D" uid="uid://dkql0e6yeojvd" path="res://scenes/Airport/ntxr010.png" id="12_mjed8"]
+[ext_resource type="Texture2D" uid="uid://cdxmnncy6eq8h" path="res://scenes/Airport/ntxr011.png" id="13_5cfh0"]
+[ext_resource type="Texture2D" uid="uid://dc4ddxughnmgb" path="res://scenes/Airport/ntxr012.png" id="14_5twmi"]
+[ext_resource type="Texture2D" uid="uid://dwliyk64whb1g" path="res://scenes/Extra Textures/ntxr013.png" id="15_2rgwq"]
+[ext_resource type="Texture2D" uid="uid://c0kcat1v5qu6i" path="res://scenes/Extra Textures/ntxr014.png" id="16_alway"]
+[ext_resource type="Texture2D" uid="uid://bd8q4jf41p5ks" path="res://scenes/Extra Textures/ntxr015.png" id="17_ar64s"]
+[ext_resource type="Texture2D" uid="uid://c6ljdr51w0pmd" path="res://scenes/Extra Textures/ntxr016.png" id="18_e02yb"]
+[ext_resource type="Texture2D" uid="uid://bnb8jp66irapw" path="res://scenes/Extra Textures/ntxr017.png" id="19_tu3im"]
+[ext_resource type="Texture2D" uid="uid://dtw213kcfaswy" path="res://scenes/Extra Textures/ntxr018.png" id="20_um1fc"]
+[ext_resource type="Texture2D" uid="uid://g785gtck0fg6" path="res://scenes/Airport/ntxr019.png" id="21_75yqh"]
+[ext_resource type="Texture2D" uid="uid://bywfpcfndbb76" path="res://scenes/Airport/ntxr020.png" id="22_ao0by"]
+[ext_resource type="Texture2D" uid="uid://dtokhsyxbfown" path="res://scenes/Airport/ntxr021.png" id="23_wafhm"]
+[ext_resource type="Texture2D" uid="uid://c77db7xjkgne8" path="res://scenes/Extra Textures/ntxr022.png" id="24_p7h87"]
+[ext_resource type="Texture2D" uid="uid://bb2hdrkmkgyhd" path="res://scenes/Extra Textures/ntxr023.png" id="25_ovv82"]
+[ext_resource type="Texture2D" uid="uid://bqllkdn55tg6j" path="res://scenes/Extra Textures/ntxr024.png" id="26_uafp3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ni6pg"]
+albedo_texture = ExtResource("2_6e246")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tenm0"]
+albedo_texture = ExtResource("3_tujlw")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6v8c8"]
+albedo_texture = ExtResource("4_c84jr")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hge13"]
+albedo_texture = ExtResource("5_a4dj4")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qwrag"]
+albedo_texture = ExtResource("6_yo0xp")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vn50n"]
+albedo_texture = ExtResource("7_udjis")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2ru10"]
+albedo_texture = ExtResource("8_qfdqj")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xrtay"]
+albedo_texture = ExtResource("9_8n47x")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_n4xsd"]
+albedo_texture = ExtResource("10_x83c6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dkths"]
+albedo_texture = ExtResource("11_2htq1")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_21dwr"]
+albedo_texture = ExtResource("12_mjed8")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6mjmw"]
+albedo_texture = ExtResource("13_5cfh0")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v411w"]
+albedo_texture = ExtResource("14_5twmi")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_48ngf"]
+albedo_texture = ExtResource("15_2rgwq")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xfers"]
+albedo_texture = ExtResource("16_alway")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nluxi"]
+albedo_texture = ExtResource("17_ar64s")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4ddw8"]
+albedo_texture = ExtResource("18_e02yb")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6mpad"]
+albedo_texture = ExtResource("19_tu3im")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pe6x0"]
+albedo_texture = ExtResource("20_um1fc")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rj61u"]
+albedo_texture = ExtResource("21_75yqh")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_byyod"]
+albedo_texture = ExtResource("22_ao0by")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xvj67"]
+albedo_texture = ExtResource("23_wafhm")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gjn6u"]
+albedo_texture = ExtResource("24_p7h87")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cibxe"]
+albedo_texture = ExtResource("25_ovv82")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bkrke"]
+albedo_texture = ExtResource("26_uafp3")
+
+[node name="Airport" instance=ExtResource("1_o13ab")]
+
+[node name="Airport_mesh" parent="Airport/Airport_arm/Skeleton3D" index="0"]
+surface_material_override/0 = SubResource("StandardMaterial3D_ni6pg")
+surface_material_override/1 = SubResource("StandardMaterial3D_tenm0")
+surface_material_override/2 = SubResource("StandardMaterial3D_6v8c8")
+surface_material_override/3 = SubResource("StandardMaterial3D_hge13")
+surface_material_override/4 = SubResource("StandardMaterial3D_qwrag")
+surface_material_override/5 = SubResource("StandardMaterial3D_vn50n")
+surface_material_override/6 = SubResource("StandardMaterial3D_2ru10")
+surface_material_override/7 = SubResource("StandardMaterial3D_xrtay")
+surface_material_override/8 = SubResource("StandardMaterial3D_n4xsd")
+surface_material_override/9 = SubResource("StandardMaterial3D_dkths")
+surface_material_override/10 = SubResource("StandardMaterial3D_21dwr")
+surface_material_override/11 = SubResource("StandardMaterial3D_6mjmw")
+surface_material_override/12 = SubResource("StandardMaterial3D_v411w")
+surface_material_override/13 = SubResource("StandardMaterial3D_48ngf")
+surface_material_override/14 = SubResource("StandardMaterial3D_xfers")
+surface_material_override/15 = SubResource("StandardMaterial3D_nluxi")
+surface_material_override/16 = SubResource("StandardMaterial3D_4ddw8")
+surface_material_override/17 = SubResource("StandardMaterial3D_6mpad")
+surface_material_override/18 = SubResource("StandardMaterial3D_pe6x0")
+surface_material_override/19 = SubResource("StandardMaterial3D_rj61u")
+surface_material_override/20 = SubResource("StandardMaterial3D_byyod")
+surface_material_override/21 = SubResource("StandardMaterial3D_xvj67")
+surface_material_override/22 = SubResource("StandardMaterial3D_gjn6u")
+surface_material_override/23 = SubResource("StandardMaterial3D_cibxe")
+surface_material_override/24 = SubResource("StandardMaterial3D_bkrke")

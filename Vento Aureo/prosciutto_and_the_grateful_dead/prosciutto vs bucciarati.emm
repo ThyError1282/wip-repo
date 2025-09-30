@@ -1,0 +1,27 @@
+[Info]
+Version = 3
+
+[Object]
+Pmd1 = F:\Kepek\Jojo's Bizarre Adventure Eyes of Heaven\xfbin fixer\Prosciutto\Prosciutto (anime, manga).pmx
+Pmd2 = F:\Kepek\Jojo's Bizarre Adventure Eyes of Heaven\xfbin fixer\Part 5 Models\Bruno Bucciariati\Bruno Bucciarati (anime, manga).pmx
+Pmd3 = F:\Kepek\Jojo's Bizarre Adventure Eyes of Heaven\xfbin fixer\Part 5 Models\Sticky Fingers\Sticky Fingers.pmx
+Pmd4 = F:\Kepek\Jojo's Bizarre Adventure Eyes of Heaven\xfbin fixer\The Grateful Dead\The Grateful Dead(game, manga).pmx
+Pmd5 = F:\Kepek\Jojo's Bizarre Adventure Eyes of Heaven\xfbin fixer\Part 5 Models\Bruno Bucciariati\ジッパーver1.1\ジッパーver1.1(x0.5).pmx
+
+[Effect]
+Default = none
+Pmd1 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.32\T_ToonShader\T_ToonShader_S1.fx
+Pmd1.show = true
+Pmd1[1] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.32\T_ToonShader\T_ToonShader_S1_EyeOn.fx
+Pmd1[3] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.32\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd2 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.32\T_ToonShader\T_ToonShader_S1.fx
+Pmd2.show = true
+Pmd2[8] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.32\T_ToonShader\T_ToonShader_S1_EyeOn.fx
+Pmd2[9] = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.32\T_ToonShader\T_ToonShader_S1_HairON2.fx
+Pmd3 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.32\T_ToonShader\T_ToonShader_S1.fx
+Pmd3.show = true
+Pmd4 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.32\T_ToonShader\T_ToonShader_S1.fx
+Pmd4.show = true
+Pmd5 = UserFile\Vsq\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.22_1.32\T_ToonShader Ver1.32\T_ToonShader\T_ToonShader_S1_HairON1.fx
+Pmd5.show = true
+

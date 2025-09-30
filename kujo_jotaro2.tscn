@@ -1,0 +1,48 @@
+[gd_scene load_steps=13 format=3 uid="uid://cvi6pk10cqr0x"]
+
+[ext_resource type="PackedScene" uid="uid://cj7t00muiqy1o" path="res://kujo_jotaro.fbx" id="1_65tcr"]
+[ext_resource type="Texture2D" uid="uid://dw5ovwx651vn2" path="res://Stardust Crusaders/kujo_jotaro/Tex.png" id="2_tyxtd"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ecppk"]
+albedo_texture = ExtResource("2_tyxtd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jymch"]
+albedo_texture = ExtResource("2_tyxtd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7c66e"]
+albedo_texture = ExtResource("2_tyxtd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_x65ci"]
+albedo_texture = ExtResource("2_tyxtd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_rlxby"]
+albedo_texture = ExtResource("2_tyxtd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dsaki"]
+albedo_texture = ExtResource("2_tyxtd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_px05n"]
+albedo_texture = ExtResource("2_tyxtd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_es2d3"]
+albedo_texture = ExtResource("2_tyxtd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6dfic"]
+albedo_texture = ExtResource("2_tyxtd")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_scv38"]
+albedo_texture = ExtResource("2_tyxtd")
+
+[node name="kujo_jotaro" instance=ExtResource("1_65tcr")]
+
+[node name="kujo_jotaro" parent="rig/Skeleton3D" index="0"]
+surface_material_override/0 = SubResource("StandardMaterial3D_ecppk")
+surface_material_override/1 = SubResource("StandardMaterial3D_jymch")
+surface_material_override/2 = SubResource("StandardMaterial3D_7c66e")
+surface_material_override/3 = SubResource("StandardMaterial3D_x65ci")
+surface_material_override/4 = SubResource("StandardMaterial3D_rlxby")
+surface_material_override/5 = SubResource("StandardMaterial3D_dsaki")
+surface_material_override/6 = SubResource("StandardMaterial3D_px05n")
+surface_material_override/7 = SubResource("StandardMaterial3D_es2d3")
+surface_material_override/8 = SubResource("StandardMaterial3D_6dfic")
+surface_material_override/9 = SubResource("StandardMaterial3D_scv38")
